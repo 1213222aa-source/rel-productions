@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>אריאל נוימן הפקות</title>
+<meta name="claude:search" content="אתר עסקי של R.E.L אריאל נוימן הפקות: צילום וידאו, עריכה, צילום סטילס, עיצוב גרפי, הגברה, הפקת אירועים וסושיאל. עיצוב שחור וצהוב עם הכותרות בפונטים של המיתוג: פתיחה בעינית מצלמה, מי אני עם תג הלוגו העגול, באנר לוגואים רץ של מוסדות ולקוחות, שבעה שירותים ברשימה גדולה, תיק עבודות אחד עם סינון לווידאו, עיצוב גרפי, לוגו ומיתוג וצילום, ויצירת קשר בוואטסאפ. Event production, videography and graphic design business website.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --y:#f9c23d; --yd:#d9a21f;
+  --k:#0b0b0b; --k2:#121212; --k3:#191919; --line:#262626;
+  --w:#f4f0e8; --mut:#9c968c; --soft:#d6d0c5;
+  --body:'Assistant',system-ui,sans-serif;
+  --ease:cubic-bezier(.2,.8,.2,1);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--k);color:var(--w);font-family:var(--body);font-size:18px;line-height:1.7;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,video{display:block;max-width:100%}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.wrap{width:min(1280px,92vw);margin-inline:auto}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:100;opacity:.045;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+
+/* brand type: headings set in the R.E.L Canva fonts, exported as images */
+.t{display:block;width:calc(var(--w) * var(--fs,80px));max-width:100%;height:auto;user-select:none;-webkit-user-drag:none}
+.t.in-line{display:inline-block;vertical-align:middle}
+
+/* small editorial label */
+.lbl{display:flex;align-items:center;gap:14px;font-weight:800;font-size:13.5px;letter-spacing:.18em;color:var(--mut)}
+.lbl b{color:var(--y);font-weight:800}
+.lbl::after{content:"";flex:1;height:1px;background:var(--line);max-width:120px}
+
+/* ---------- header ---------- */
+header{position:fixed;inset:0 0 auto;z-index:50;transition:background .35s,border-color .35s;border-bottom:1px solid transparent}
+header.solid{background:rgba(11,11,11,.88);backdrop-filter:blur(14px);border-color:var(--line)}
+header .wrap{display:flex;align-items:center;gap:30px;height:78px}
+.brand img{height:32px;width:auto}
+nav{display:flex;gap:30px;margin-inline-start:auto;font-weight:600;font-size:16px}
+nav a{opacity:.72;transition:opacity .2s;position:relative;white-space:nowrap}
+nav a:hover{opacity:1}
+nav a::after{content:"";position:absolute;inset:auto 0 -7px;height:2px;background:var(--y);transform:scaleX(0);transition:transform .3s var(--ease)}
+nav a:hover::after{transform:scaleX(1)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--y);color:var(--k);font-weight:800;padding:13px 24px;border-radius:999px;transition:transform .25s var(--ease),box-shadow .25s;white-space:nowrap;flex:none;font-size:16.5px}
+.cta:hover{transform:translateY(-2px);box-shadow:0 12px 30px -12px var(--y)}
+.cta svg{width:20px;height:20px}
+.cta.ghost{background:transparent;color:var(--w);box-shadow:inset 0 0 0 1.5px #ffffff38}
+.cta.ghost:hover{box-shadow:inset 0 0 0 1.5px var(--y)}
+.cta.dark{background:var(--k);color:var(--y)}
+@media (max-width:980px){nav{display:none} header .cta{margin-inline-start:auto;padding:10px 16px;font-size:15px}}
+
+/* ---------- hero ---------- */
+.hero{position:relative;min-height:100vh;padding:140px 0 90px;display:flex;align-items:center;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-25% auto auto -15%;width:75vw;height:75vw;background:radial-gradient(circle,#f9c23d1c,transparent 60%);pointer-events:none}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:70px;align-items:center;position:relative}
+.hero .lbl{margin-bottom:34px}
+.bsd-top{--fs:clamp(22px,1.9vw,28px);margin-bottom:30px}
+.stack{--fs:clamp(70px,9.6vw,150px);display:grid;gap:calc(var(--fs) * .16)}
+.stack .t{opacity:0;transform:translateY(24px);animation:up .9s var(--ease) forwards}
+.stack .t:nth-child(2){animation-delay:.12s}.stack .t:nth-child(3){animation-delay:.24s}
+@keyframes up{to{opacity:1;transform:none}}
+.lead{font-size:clamp(18px,1.45vw,20.5px);color:var(--soft);max-width:540px;margin-top:38px;font-weight:400}
+.slogan{display:inline-flex;align-items:center;gap:12px;margin-top:26px;font-weight:800;font-size:clamp(17px,1.4vw,20px);color:var(--k);background:var(--y);padding:8px 18px 8px 16px;border-radius:4px;transform:rotate(-1.2deg)}
+.slogan svg{width:20px;height:20px;flex:none}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap;margin-top:34px}
+
+.vf{position:relative;aspect-ratio:1066/1600;width:min(100%,calc(78vh * .66625));margin-inline:auto}
+.vf .shot{position:absolute;inset:0;border-radius:4px;overflow:hidden;background:#222}
+.vf .shot img{position:absolute;width:118%;height:118%;max-width:none;left:-10.8%;top:0;object-fit:cover;transform-origin:51.5% 30%;animation:kb 18s ease-in-out infinite alternate}
+@keyframes kb{to{transform:scale(1.05)}}
+.vf .shot::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0006 0%,#0000 22%,#0000 60%,#000d)}
+.vf i{position:absolute;width:44px;height:44px;border:2.5px solid var(--y);z-index:2}
+.vf i:nth-child(1){top:-12px;right:-12px;border-left:0;border-bottom:0}
+.vf i:nth-child(2){top:-12px;left:-12px;border-right:0;border-bottom:0}
+.vf i:nth-child(3){bottom:-12px;right:-12px;border-left:0;border-top:0}
+.vf i:nth-child(4){bottom:-12px;left:-12px;border-right:0;border-top:0}
+.hud{position:absolute;z-index:3;font:700 13px/1 ui-monospace,Menlo,monospace;letter-spacing:.1em;color:#fff;display:flex;align-items:center;gap:8px;direction:ltr}
+.hud.rec{top:20px;left:20px}
+.hud.rec::before{content:"";width:10px;height:10px;border-radius:50%;background:#ff3b30;animation:blink 1.2s infinite}
+.hud.tc{top:20px;right:20px}
+.hud.iso{bottom:22px;left:20px;opacity:.75}
+.vf .tag{position:absolute;z-index:3;bottom:20px;right:20px}
+.vf .tag img{width:140px}
+.vf .grid{position:absolute;inset:0;z-index:1;pointer-events:none;background:
+  linear-gradient(90deg,transparent calc(33.33% - .5px),#ffffff1c calc(33.33% - .5px),#ffffff1c calc(33.33% + .5px),transparent calc(33.33% + .5px),transparent calc(66.66% - .5px),#ffffff1c calc(66.66% - .5px),#ffffff1c calc(66.66% + .5px),transparent calc(66.66% + .5px)),
+  linear-gradient(180deg,transparent calc(33.33% - .5px),#ffffff1c calc(33.33% - .5px),#ffffff1c calc(33.33% + .5px),transparent calc(33.33% + .5px),transparent calc(66.66% - .5px),#ffffff1c calc(66.66% - .5px),#ffffff1c calc(66.66% + .5px),transparent calc(66.66% + .5px))}
+@keyframes blink{50%{opacity:.15}}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);font-size:12px;letter-spacing:.3em;color:var(--mut);font-weight:700;display:flex;flex-direction:column;align-items:center;gap:10px}
+.scroll::after{content:"";width:1px;height:38px;background:linear-gradient(var(--y),transparent);animation:drip 2s infinite}
+@keyframes drip{0%{transform:scaleY(0);transform-origin:top}50%{transform:scaleY(1);transform-origin:top}51%{transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
+@media (max-width:900px){.hero .wrap{grid-template-columns:1fr;gap:60px}.vf{max-width:440px}.hero{padding-top:118px}.scroll{display:none}}
+
+/* ---------- ticker ---------- */
+.ticker{background:var(--y);color:var(--k);overflow:hidden;transform:rotate(-1.2deg);margin:0 -10px;border-block:3px solid var(--k);position:relative;z-index:2}
+.ticker div{display:flex;width:max-content;animation:tick 42s linear infinite;padding:16px 0}
+.ticker span{display:flex;align-items:center;gap:40px;padding-inline-end:40px;white-space:nowrap;font-weight:800;font-size:30px;letter-spacing:-.01em}
+.ticker span::after{content:"";width:12px;height:12px;background:var(--k);transform:rotate(45deg)}
+@keyframes tick{to{transform:translateX(50%)}}
+
+/* ---------- sections ---------- */
+section{padding:140px 0}
+.head{margin-bottom:70px}
+.head .lbl{margin-bottom:26px}
+.head .hand{--fs:clamp(34px,3.2vw,48px);margin-bottom:10px}
+.head .big{--fs:clamp(54px,6.6vw,104px)}
+.head .big + .big{margin-top:calc(var(--fs) * .12)}
+.head h2.row{display:flex;align-items:flex-end;gap:min(22px,2.4vw);flex-wrap:nowrap}
+.head h2.row .big{--fs:min(clamp(54px,6.6vw,104px),calc(92vw / 9.7));flex:none}
+.head h2.row .big + .big{margin-top:0}
+.head p{max-width:480px;color:var(--mut);font-size:18px;margin-top:26px}
+.head.split{display:flex;justify-content:space-between;align-items:flex-end;gap:40px;flex-wrap:wrap}
+.head.split p{margin-top:0}
+
+/* about */
+.about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px;align-items:center}
+.seal{position:relative;aspect-ratio:1;width:min(440px,100%);margin-inline:auto}
+.seal .ring{position:absolute;inset:0;animation:spin 40s linear infinite}
+.seal .ring text{font:800 15px var(--body);fill:var(--mut)}
+.seal img{position:absolute;inset:15%;width:70%;height:70%;filter:drop-shadow(0 30px 60px #000)}
+.seal::before{content:"";position:absolute;inset:11%;border-radius:50%;border:1px dashed #f9c23d66;box-shadow:0 0 120px -20px #f9c23d40}
+@keyframes spin{to{transform:rotate(-360deg)}}
+.about-txt .hand{--fs:clamp(36px,3.4vw,52px);margin-bottom:12px}
+.about-txt .big{--fs:clamp(54px,6vw,96px);margin-bottom:34px}
+.about-txt p{margin-bottom:18px;color:var(--soft);font-size:19px}
+.about-txt p strong{color:var(--w);font-weight:700}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);margin-top:40px;border-block:1px solid var(--line)}
+.fact{padding:22px 0 22px 20px}
+.fact + .fact{padding-inline-start:20px;border-inline-start:1px solid var(--line)}
+.fact b{display:block;font-weight:800;font-size:17px;color:var(--y);margin-bottom:4px}
+.fact span{font-size:15.5px;color:var(--mut);line-height:1.5;display:block}
+.press{display:inline-flex;align-items:center;gap:16px;margin-top:30px;font-size:16.5px;color:var(--soft);transition:color .2s}
+.press:hover{color:var(--w)}
+.press .pl{flex:none;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--y);display:grid;place-items:center;color:var(--y);transition:background .25s,color .25s}
+.press:hover .pl{background:var(--y);color:var(--k)}
+.press .pl svg{width:16px;height:16px;margin-right:-3px}
+@media (max-width:900px){.about .wrap{grid-template-columns:1fr;gap:56px}.seal{width:min(320px,80vw)}.facts{grid-template-columns:1fr}.fact,.fact + .fact{padding:18px 0;border-inline-start:0}.fact + .fact{border-top:1px solid var(--line)}}
+
+/* clients marquee */
+.clients{background:#fff;color:var(--k);padding:0}
+.clients .lbl{color:#8a857c}.clients .lbl::after{background:#e4e1db}
+.clients .head{margin-bottom:56px}
+.clients .head p{color:#6b665d}
+.marq{position:relative;overflow:hidden;padding:34px 0;
+  -webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.marq .track{display:flex;width:max-content;animation:tick 40s linear infinite}
+.marq .set{display:flex;gap:20px;padding-inline-end:20px}
+.lg{flex:none;width:220px;height:132px;background:#fff;border:0;border-radius:3px;display:grid;place-items:center;padding:20px 26px;position:relative;transition:border-color .3s}
+.lg img{max-width:100%;max-height:92px;width:auto;object-fit:contain;mix-blend-mode:multiply}
+.clients .more{margin-top:40px;text-align:center;font-size:16.5px;color:#6b665d}
+@media (max-width:640px){.lg{width:160px;height:100px;padding:14px 18px}.lg img{max-height:68px}}
+
+/* services: big editorial list */
+.svl{border-top:1px solid var(--line)}
+.sv{display:grid;grid-template-columns:70px minmax(0,1.1fr) minmax(0,1fr) 210px;gap:40px;align-items:center;padding:42px 0;border-bottom:1px solid var(--line);position:relative;isolation:isolate}
+.sv::before{content:"";position:absolute;inset:0 -3vw;background:linear-gradient(90deg,#f9c23d00,#f9c23d0f 40%,#f9c23d1a);z-index:-1;opacity:0;transition:opacity .4s}
+.sv:hover::before{opacity:1}
+.sv .no{font-weight:800;font-size:15px;letter-spacing:.12em;color:var(--mut);align-self:start;padding-top:14px}
+.sv .no b{display:block;width:44px;height:44px;border-radius:50%;border:1.5px solid #ffffff30;display:grid;place-items:center;margin-top:14px;color:var(--y);transition:background .3s,border-color .3s,color .3s}
+.sv .no b svg{width:22px;height:22px}
+.sv:hover .no b{background:var(--y);border-color:var(--y);color:var(--k)}
+.sv .nm{--fs:clamp(52px,6.4vw,100px);transition:transform .5s var(--ease)}
+.sv:hover .nm{transform:translateX(-14px)}
+.sv p{color:var(--soft);font-size:17.5px;margin-bottom:16px}
+.sv .pic{aspect-ratio:4/3;border-radius:6px;overflow:hidden;background:#1d1d1d;transform:rotate(-2deg);transition:transform .5s var(--ease);box-shadow:0 20px 40px -20px #000}
+.sv .pic img{width:100%;height:100%;object-fit:cover;filter:grayscale(.85) brightness(.8);transition:filter .5s,transform .7s var(--ease)}
+.sv:hover .pic{transform:rotate(0) scale(1.04)}
+.sv:hover .pic img{filter:none;transform:scale(1.06)}
+.sv ul{list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.sv li{font-size:14.5px;font-weight:600;color:#d8d2c6;border:1px solid #ffffff1f;border-radius:999px;padding:5px 14px}
+@media (max-width:1100px){.sv{grid-template-columns:60px minmax(0,1fr) minmax(0,1fr)}.sv .pic{display:none}}
+@media (max-width:980px){.sv{grid-template-columns:52px 1fr;gap:18px 20px;padding:34px 0}.sv .desc{grid-column:2}.sv .no{padding-top:4px}.sv .no b{width:38px;height:38px}}
+
+/* portfolio */
+.work{background:var(--k2);border-top:1px solid var(--line)}
+.filters{display:flex;gap:8px;flex-wrap:wrap}
+.filters button{padding:10px 20px;border-radius:999px;border:1px solid var(--line);font-weight:700;font-size:15.5px;color:#cfc8bc;transition:all .2s;display:inline-flex;gap:8px;align-items:center}
+.filters button small{font-size:12.5px;color:var(--mut);font-weight:700}
+.filters button:hover{border-color:#ffffff55;color:var(--w)}
+.filters button.on{background:var(--y);color:var(--k);border-color:var(--y)}
+.filters button.on small{color:#00000099}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:10px}
+.tile{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:#1d1d1d;cursor:zoom-in;animation:rise .5s var(--ease) both}
+.tile img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease),filter .4s}
+.tile.top img{object-position:50% 0}
+.tile:hover img{transform:scale(1.06);filter:brightness(.55)}
+.tile .cap{position:absolute;inset:auto 0 0;padding:12px 12px 11px;font-weight:700;font-size:14px;line-height:1.3;opacity:0;transform:translateY(6px);transition:all .3s}
+.tile .cap small{display:block;color:var(--y);font-size:12px;font-weight:700;margin-top:2px}
+.tile:hover .cap{opacity:1;transform:none}
+.tile .kind{position:absolute;top:9px;right:9px;width:30px;height:30px;border-radius:50%;background:#000a;backdrop-filter:blur(4px);display:grid;place-items:center;color:var(--y)}
+.tile .kind svg{width:13px;height:13px;margin-right:-2px}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}}
+@media (hover:none){.tile .cap{opacity:1;transform:none;background:linear-gradient(transparent,#000d);padding-top:30px}}
+@media (max-width:640px){.tiles{grid-template-columns:repeat(3,1fr);gap:6px}.tile{border-radius:4px}.tile .cap{display:none}.tile .kind{width:24px;height:24px;top:6px;right:6px}.tile .kind svg{width:10px;height:10px}}
+.work .foot{display:flex;justify-content:center;gap:12px;margin-top:46px;flex-wrap:wrap}
+
+dialog{border:0;padding:0;background:transparent;max-width:94vw;max-height:94vh;margin:auto;color:var(--w)}
+dialog::backdrop{background:#000000e6;backdrop-filter:blur(8px)}
+dialog .media img,dialog .media video{max-width:92vw;max-height:80vh;width:auto;border-radius:6px;margin-inline:auto;background:#000}
+dialog .meta{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:14px;flex-wrap:wrap;text-align:center}
+dialog .meta p{font-weight:700}
+dialog .meta small{color:var(--y);font-weight:600;margin-inline-start:8px}
+dialog .x{position:fixed;top:18px;left:18px;width:48px;height:48px;border-radius:50%;background:var(--y);color:var(--k);font-size:26px;font-weight:800;line-height:1}
+dialog .nv{position:fixed;top:50%;width:52px;height:52px;border-radius:50%;background:#ffffff1f;font-size:28px;transform:translateY(-50%)}
+dialog .nv:hover{background:var(--y);color:var(--k)}
+dialog .prev{right:18px}
+dialog .next{left:18px}
+dialog .cta{padding:10px 18px;font-size:15px}
+
+/* promise */
+.promise{background:var(--y);color:var(--k);padding:80px 0 76px;text-align:center}
+.promise .t{--fs:clamp(30px,4.2vw,58px);margin-inline:auto}
+.promise p{font-weight:700;font-size:clamp(17px,1.4vw,20px);margin:18px 0 28px}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start}
+.contact .hand{--fs:clamp(40px,4vw,62px);margin-bottom:6px}
+.contact .big{--fs:clamp(64px,7.4vw,118px);margin-bottom:30px}
+.contact .lead{margin:0 0 34px}
+.me{position:relative;isolation:isolate;margin:10px 14px 48px 0;width:min(300px,72%);aspect-ratio:4/5;transform:rotate(-3deg);transition:transform .5s var(--ease)}
+.me:hover{transform:rotate(0) scale(1.02)}
+.me img{width:100%;height:100%;object-fit:cover;object-position:50% 12%;display:block;border-radius:8px;box-shadow:0 24px 50px -18px #000}
+.me::before{content:"";position:absolute;inset:0;border:2.5px solid var(--y);border-radius:8px;transform:translate(-16px,14px) rotate(5deg);z-index:-1;transition:transform .5s var(--ease)}
+.me:hover::before{transform:translate(-10px,10px) rotate(3deg)}
+.me figcaption{position:absolute;z-index:1;bottom:-16px;inset-inline-start:-14px;font-size:14.5px;font-weight:700;color:var(--k);background:var(--y);padding:6px 14px;border-radius:3px;transform:rotate(2deg);white-space:nowrap}
+.me figcaption b{font-weight:800}
+.ch{border-top:1px solid var(--line)}
+.ch a{display:flex;align-items:center;gap:18px;padding:22px 4px;border-bottom:1px solid var(--line);transition:padding .3s var(--ease)}
+.ch a:hover{padding-inline-start:14px}
+.ch .i{width:50px;height:50px;border-radius:50%;border:1.5px solid #ffffff30;color:var(--y);display:grid;place-items:center;flex:none;transition:all .3s}
+.ch a:hover .i{background:var(--y);color:var(--k);border-color:var(--y)}
+.ch .i svg{width:22px;height:22px}
+.ch b{display:block;font-size:19px;font-weight:700}
+.ch small{color:var(--mut);font-size:15px;direction:ltr;display:inline-block}
+.ch .ar{margin-inline-start:auto;font-size:22px;color:var(--mut);transition:transform .3s var(--ease),color .3s}
+.ch a:hover .ar{transform:translateX(-6px);color:var(--y)}
+form{background:var(--k2);border:1px solid var(--line);border-radius:10px;padding:38px;display:grid;gap:18px}
+form h3{font-weight:800;font-size:24px}
+label{display:grid;gap:7px;font-weight:700;font-size:14.5px;color:#cfc8bc}
+input,select,textarea{color-scheme:dark;font:inherit;font-size:17px;color:var(--w);background:var(--k);border:1px solid var(--line);border-radius:6px;padding:14px 16px;width:100%;transition:border-color .2s}
+input:focus,select:focus,textarea:focus{outline:0;border-color:var(--y)}
+textarea{min-height:110px;resize:vertical}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips label{display:block}
+.chips input{position:absolute;opacity:0;width:1px;height:1px}
+.chips span{display:inline-block;padding:8px 15px;border-radius:999px;border:1px solid var(--line);font-weight:600;font-size:15px;cursor:pointer;transition:all .2s;user-select:none}
+.chips input:checked+span{background:var(--y);color:var(--k);border-color:var(--y)}
+.chips input:focus-visible+span{outline:2px solid var(--y);outline-offset:2px}
+form .cta{font-size:18px;padding:16px}
+form .note{font-size:14px;color:var(--mut);text-align:center}
+@media (max-width:900px){.contact .wrap{grid-template-columns:1fr;gap:56px}form{padding:24px}}
+
+footer{border-top:1px solid var(--line);padding:60px 0 46px}
+footer .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center}
+footer .logo{height:72px;width:auto}
+footer .bsd{--fs:34px;margin-inline:auto}
+footer .ph{--fs:44px}
+footer .copy{grid-column:1/-1;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--mut);font-size:14.5px;border-top:1px solid var(--line);padding-top:24px}
+footer .copy a:hover{color:var(--w)}
+@media (max-width:760px){footer .wrap{grid-template-columns:1fr;justify-items:center;text-align:center;gap:26px}footer .bsd{margin:0}footer .copy{justify-content:center}}
+.fab{position:fixed;bottom:22px;left:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;display:grid;place-items:center;box-shadow:0 12px 30px -8px #000;transition:transform .2s}
+.fab:hover{transform:scale(1.08)}
+.fab.ig{bottom:94px;background:radial-gradient(circle at 30% 107%,#fdf497 0%,#fd5949 45%,#d6249f 60%,#285aeb 90%)}
+.fab.ig svg{width:29px;height:29px}
+.fab svg{width:31px;height:31px;color:#fff}
+.reveal{opacity:0;transform:translateY(34px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.reveal.in{opacity:1;transform:none}
+@media (max-width:640px){
+  .slogan{white-space:nowrap;font-size:min(20px,3.7vw);gap:7px;padding:7px 11px;max-width:100%}
+  .slogan svg{width:15px;height:15px}
+  .hud{font-size:10px;letter-spacing:.06em}
+  .hud.rec{top:14px;left:14px}.hud.tc{top:14px;right:14px}
+  .hud.iso{bottom:16px;left:14px}
+  .vf .tag{bottom:14px;right:14px}
+  .vf .tag img{width:78px}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.reveal,.stack .t{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap">
+    <a href="#top" class="brand" aria-label="R.E.L דף הבית"><img src="img/logo-mark.png" alt="R.E.L"></a>
+    <nav>
+      <a href="#about">מי אני?</a>
+      <a href="#clients">לקוחות</a>
+      <a href="#services">שירותים</a>
+      <a href="#work">תיק עבודות</a>
+      <a href="#contact">צור קשר</a>
+    </nav>
+    <a class="cta" href="https://wa.me/972532704698" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s.9 2.6 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg>בואו נדבר</a>
+  </div>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <img class="t bsd-top" src="img/type/h-bsd.png" alt="בסיעתא דשמיא" style="--w:6.513">
+      <h1 class="stack">
+        <img class="t" src="img/type/h-price.png" alt="מחיר." style="--w:1.925">
+        <img class="t" src="img/type/h-quality.png" alt="איכות." style="--w:2.254">
+        <img class="t" src="img/type/h-speed.png" alt="מהירות." style="--w:2.679">
+      </h1>
+      <p class="lead">וידאו, סטילס, עריכה, עיצוב גרפי, סושיאל, הגברה והפקת אירועים.</p>
+      <span class="slogan"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6"/></svg>את האירוע הבא שלכם סוגרים בעזרת ה׳ ב-5 דקות!</span>
+      <div class="btns">
+        <a class="cta" href="#contact">בואו נדבר</a>
+        <a class="cta ghost" href="#work">לתיק העבודות ←</a>
+      </div>
+    </div>
+    <div class="vf" aria-hidden="true">
+      <i></i><i></i><i></i><i></i>
+      <div class="shot"><img src="img/ariel-portrait.jpg" alt="אריאל נוימן" fetchpriority="high"></div>
+      <span class="grid"></span>
+      <span class="hud rec">REC</span>
+      <span class="hud tc" id="tc">00:00:00:00</span>
+      <span class="hud iso">4K · 25P · ISO 400 · f/2.8</span>
+      <div class="tag"><img src="img/logo-white-a.png" alt=""></div>
+    </div>
+  </div>
+</section>
+
+<div class="ticker" aria-hidden="true"><div id="tick"></div></div>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="wrap">
+    <div class="seal reveal" aria-hidden="true">
+      <svg class="ring" viewBox="0 0 400 400"><defs><path id="cir" d="M200,200 m-182,0 a182,182 0 1,1 364,0 a182,182 0 1,1 -364,0"/></defs><text direction="rtl" text-anchor="middle"><textPath href="#cir" startOffset="50%" textLength="1110" lengthAdjust="spacing">צילום וידאו • עריכה • צילום סטילס • עיצוב גרפי • הגברה • הפקת אירועים • סושיאל •</textPath></text></svg>
+      <img src="img/badge.png" alt="">
+    </div>
+    <div class="about-txt reveal">
+      <div class="lbl"><b>01</b> מי אני?</div>
+      <br>
+      <img class="t hand" src="img/type/h-nice.png" alt="נעים מאוד," style="--w:4.822">
+      <h2><img class="t big" src="img/type/h-iam.png" alt="אני אריאל נוימן" style="--w:4.947"></h2>
+      <p>מאחורי <strong>R.E.L</strong> עומד בחור אחד עם מצלמה, מחשב עריכה והרבה אהבה לאנשים ולסיפורים שלהם. אני מצלם, עורך ומעצב לישיבות, לאולפנות, לתלמודי תורה, לתנועות נוער ולקהילות, ולכל מי שרוצה שהרגע שלו ייראה כמו שצריך.</p>
+      <p>הכול התחיל בתנועת הנוער: סרטוני חודש ארגון, טקסים וסיכומי שנה לסניף <strong>אריאל חיפה</strong>. משם זה צמח לסרטוני תדמית ופרומואים, לטקסי זיכרון, לכנסים ולערבי התרמה, ולמיתוג מלא לעסקים: לוגו, פלאיירים ורשתות חברתיות.</p>
+      <p>מה שחשוב לי פשוט: <strong>תוצר שנראה מקצועי, מחיר הוגן וזמינות אמיתית.</strong> אצלי אתם מדברים ישר איתי, בלי מוקד ובלי תיווך.</p>
+      <a class="press" href="https://www.youtube.com/watch?v=G2wU2oBNZe4" target="_blank" rel="noopener">
+        <span class="pl"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span>
+        <span><b>בשבע · ״בחינוך יוצא מהכלל״</b><br>הכתבה עליי, לצפייה ביוטיוב</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CLIENTS -->
+<section id="clients" class="clients" aria-label="לקוחות">
+  <div class="marq" id="marq"><div class="track" id="track"></div></div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="wrap">
+    <div class="head split reveal">
+      <div>
+        <div class="lbl"><b>02</b> שירותים</div>
+        <img class="t hand" src="img/type/h-whatido.png" alt="מה אני עושה" style="--w:6.2">
+        <h2 class="row"><img class="t big" src="img/type/h-seven.png" alt="שבעה שירותים." style="--w:5.25"><img class="t big" src="img/type/h-one.png" alt="הפקה אחת." style="--w:3.925"></h2>
+      </div>
+    </div>
+    <div class="svl" id="svl"></div>
+  </div>
+</section>
+
+<!-- WORK -->
+<section id="work" class="work">
+  <div class="wrap">
+    <div class="head split reveal">
+      <div><div class="lbl"><b>03</b> עבודות</div><h2><img class="t big" src="img/type/h-work.png" alt="תיק עבודות" style="--w:3.829"></h2></div>
+      <div class="filters" id="filters" role="tablist"></div>
+    </div>
+    <div class="tiles" id="tiles"></div>
+    <div class="foot">
+      <a class="cta ghost" href="https://www.youtube.com/@R.E.L123/videos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" style="width:26px;height:26px"><rect x="1.5" y="5" width="21" height="14" rx="4.5" fill="#f9c23d"/><path d="M10 9v6l5.2-3z" fill="#0b0b0b"/></svg>עוד סרטונים ביוטיוב ←</a>
+      <a class="cta ghost" href="https://www.instagram.com/r.e.l_productions/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#f9c23d" stroke-width="2.2" style="width:22px;height:22px"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#f9c23d" stroke="none"/></svg>עוד עבודות באינסטגרם ←</a>
+    </div>
+  </div>
+</section>
+
+<dialog id="lb"><button class="x" aria-label="סגירה">×</button><button class="nv prev" aria-label="הקודם">›</button><button class="nv next" aria-label="הבא">‹</button><div class="media"></div><div class="meta"><p></p></div></dialog>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="lbl"><b>04</b> צור קשר</div>
+      <br>
+      <img class="t hand" src="img/type/h-yalla.png" alt="יאללה," style="--w:2.411">
+      <h2><img class="t big" src="img/type/h-talk.png" alt="בואו נדבר" style="--w:3.175"></h2>
+      <p class="lead">אירוע בדרך? צריכים סרטון, לוגו או מישהו שינהל לכם את האינסטגרם? ספרו לי בכמה מילים ואחזור אליכם בהקדם.</p>
+      <figure class="me"><img src="img/ariel-cam.jpg" alt="אריאל נוימן עם המצלמה" loading="lazy"><figcaption><b>אריאל נוימן</b> · R.E.L הפקות</figcaption></figure>
+      <div class="ch">
+        <a href="https://wa.me/972532704698" target="_blank" rel="noopener"><span class="i"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm4.5 12.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s.9 2.6 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></span><span><b>וואטסאפ</b><small>053-270-4698</small></span><span class="ar">←</span></a>
+        <a href="https://www.instagram.com/r.e.l_productions/" target="_blank" rel="noopener"><span class="i"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg></span><span><b>אינסטגרם</b><small>@r.e.l_productions</small></span><span class="ar">←</span></a>
+        <a href="https://www.youtube.com/@R.E.L123" target="_blank" rel="noopener"><span class="i"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.6 12 5.6 12 5.6s-6 0-7.9.5A3 3 0 0 0 2 8.2 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.5 7.9.5 7.9.5s6 0 7.9-.5a3 3 0 0 0 2.1-2.1c.3-1.2.4-2.5.4-3.8s-.1-2.6-.4-3.8ZM10 15V9l5.2 3Z"/></svg></span><span><b>יוטיוב</b><small>@R.E.L123</small></span><span class="ar">←</span></a>
+      </div>
+    </div>
+    <form id="f" class="reveal" novalidate>
+      <h3>ספרו לי מה צריך</h3>
+      <label>שם<input id="fname" name="fname" autocomplete="name" placeholder="איך קוראים לכם?"></label>
+      <label>סוג האירוע או הפרויקט
+        <select id="ftype" name="ftype">
+          <option value="">בחרו…</option>
+          <option>אירוע במוסד או בקהילה</option>
+          <option>טקס או כנס</option>
+          <option>בר/בת מצווה ואירוע משפחתי</option>
+          <option>סרטון תדמית או מיתוג לעסק</option>
+          <option>עיצוב גרפי בלבד</option>
+          <option>ניהול סושיאל</option>
+          <option>משהו אחר</option>
+        </select>
+      </label>
+      <div><label style="margin-bottom:8px">מה צריך? (אפשר כמה)</label>
+        <div class="chips" id="chips"></div>
+      </div>
+      <label>תאריך משוער<input id="fdate" name="fdate" type="date"></label>
+      <label>עוד כמה מילים<textarea id="fmsg" name="fmsg" placeholder="איפה, כמה אנשים, מה החלום…"></textarea></label>
+      <button class="cta" type="submit"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Z"/></svg>שליחה בוואטסאפ</button>
+      <p class="note">הלחיצה פותחת וואטסאפ עם ההודעה מוכנה. שום דבר לא נשמר באתר.</p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img class="logo" src="img/logo-wide.png" alt="R.E.L אריאל נוימן הפקות" loading="lazy">
+    <img class="t bsd" src="img/type/h-bsd.png" alt="בסיעתא דשמיא" style="--w:6.513" loading="lazy">
+    <a href="https://wa.me/972532704698" target="_blank" rel="noopener"><img class="t ph" src="img/type/h-phone.png" alt="053-270-4698" style="--w:3.491" loading="lazy"></a>
+    <div class="copy"><span>© <span id="yr"></span> R.E.L · אריאל נוימן הפקות</span><span><a href="https://www.instagram.com/r.e.l_productions/" target="_blank" rel="noopener">אינסטגרם</a> · <a href="https://www.youtube.com/@R.E.L123" target="_blank" rel="noopener">יוטיוב</a></span></div>
+  </div>
+</footer>
+
+<a class="fab ig" href="https://www.instagram.com/r.e.l_productions/" target="_blank" rel="noopener" aria-label="אינסטגרם"><svg viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#fff" stroke="none"/></svg></a>
+<a class="fab" href="https://wa.me/972532704698" target="_blank" rel="noopener" aria-label="וואטסאפ"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.6 0-3.1-.4-4.4-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3c-.2.3-.9.9-.9 2.2s.9 2.6 1.1 2.7c.1.2 1.8 2.8 4.4 3.9 1.6.7 2.3.8 3.1.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.3-.2-.5-.3Z"/></svg></a>
+
+<script>
+const $ = id => document.getElementById(id);
+const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>';
+
+/* ticker */
+const words = ['צילום וידאו','עריכה','צילום סטילס','עיצוב גרפי','הגברה','הפקת אירועים','סושיאל'];
+const row = words.map(w=>`<span>${w}</span>`).join('');
+$('tick').innerHTML = row.repeat(6);
+
+/* timecode */
+(()=>{const t0=performance.now(),el=$('tc');const p=n=>String(n).padStart(2,'0');
+ (function loop(){const s=(performance.now()-t0)/1000;el.textContent=`${p(s/3600|0)}:${p(s/60%60|0)}:${p(s%60|0)}:${p((s*25|0)%25)}`;requestAnimationFrame(loop)})();})();
+
+/* clients marquee */
+const clients = [
+  ['c09.png','ישיבת בני עקיבא יבנה חיפה'],['c05.png','בני עקיבא, רשת של חינוך'],['c04.png','ישיבת חיפה אור וישועה'],
+  ['c03.png','קהילת אור וישועה'],['c16.jpg','עיריית חיפה'],['c14.jpg','ת״ת כנפי אלישע, טירת הכרמל'],['c02.png','תנועת אריאל סניף חיפה'],
+  ['c15.jpg','המועצה הדתית רמת גן'],['c01.png','אולפנת בני עקיבא סגולה'],['c07.png','אולפנת רננה'],['c10.png','מדליקים תקשר'],
+  ['c08.png','נושמים עוצמה'],['c06.png','צמד ברזל'],
+  ['c11.jpg','קילשטוק'],['c12.jpg','בומש וערן'],
+];
+const set = (hide)=>`<div class="set"${hide?' aria-hidden="true"':''}>${clients.map(([f,n])=>`<div class="lg" data-n="${n}"><img src="img/clients/${f}" alt="${hide?'':n}"></div>`).join('')}</div>`;
+$('track').innerHTML = set(false) + set(true);
+
+/* services */
+const I = {
+ vid:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="2" y="6" width="14" height="12" rx="2"/><path d="m16 10 6-3v10l-6-3z"/></svg>',
+ cam:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 8h4l2-3h6l2 3h4v11H3z"/><circle cx="12" cy="13" r="4"/></svg>',
+ edit:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.6 7.6 20 18M8.6 16.4 20 6"/></svg>',
+ gfx:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.6-.8 1.6-1.6 0-1.2-1-1.4-1-2.5 0-.9.7-1.4 1.6-1.4H17a4 4 0 0 0 4-4c0-4.7-4-8.5-9-8.5Z"/><circle cx="7.5" cy="11" r="1.2" fill="currentColor"/><circle cx="10" cy="7" r="1.2" fill="currentColor"/><circle cx="15" cy="7.5" r="1.2" fill="currentColor"/></svg>',
+ phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="m10.5 9 4 2.5-4 2.5z" fill="currentColor"/></svg>',
+ mic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></svg>',
+ star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 21V9l8-6 8 6v12"/><path d="M9 21v-6h6v6"/><path d="M12 3v3"/></svg>',
+};
+const svc = [
+ ['vid','s-video',3.675,'צילום וידאו','yt/9bSUwpcbSB0.jpg','סרטוני תדמית, קליפים, סיכומי אירועים וטקסים. צילום שמרגיש את האווירה ותופס את הרגעים הקטנים שאחר כך הכי זוכרים.',['קליפים למוסדות ולנוער','סרטוני תדמית לעסקים','תיעוד אירועים וטקסים','צילום הרצאות ושיעורים']],
+ ['edit','s-edit',1.992,'עריכה','yt/UJFFYTnRR6g.jpg','מהחומר הגולמי לסרטון שמרגש. קצב, מוזיקה, כתוביות וגרפיקה, מותאם לכל מסך: יוטיוב, אינסטגרם או המקרן באולם.',['עריכת וידאו מקצועית','כתוביות, מוזיקה וגרפיקה','סטוריז, רילס וטיקטוק','סרטוני סיכום']],
+ ['cam','s-stills',4.266,'צילום סטילס','ph/e1.jpg','תמונות חדות ומוארות היטב, מאירועים קטנים ועד כנסים של מאות אנשים. כל התמונות נשלחות אליכם באותו יום.',['בר/בת מצווה ואירועים משפחתיים','כנסים ואירועי מוסד','תמונות מחזור','צילומי תדמית','בוקים']],
+ ['gfx','s-design',3.464,'עיצוב גרפי','work/f-gala.jpg','פלאיירים, רולאפים, שלטים, לוגואים וכל מה שצריך לעצב לאירוע, למוסד או לעסק.',['פוסטרים ופלאיירים','רולאפים ושלטים','לוגו ומיתוג לעסק','מצגות לטקסים','הזמנות','מגנטים','חולצות']],
+ ['mic','s-sound',2.119,'הגברה','ph/e6.jpg','סאונד נקי שכולם שומעים, מהשורה הראשונה ועד האחרונה.<br>לבר מצוות, בריתות ואירועי חברה.',['מערכת סאונד לאירוע','מיקרופונים לנאומים','מוזיקה ברקע','ליווי טכני כל הערב']],
+ ['star','s-events',4.770,'הפקת אירועים','ph/e2.jpg','מהרעיון הראשון ועד שמכבים את האורות. אני מחזיק את כל החוטים כדי שאתם תוכלו פשוט ליהנות.',['תכנון מהרעיון ועד הביצוע','תיאום הצד הטכני','תוכן להקרנה','ליווי צמוד ביום עצמו','השכרת מכונות','השכרת מתנפחים']],
+ ['phone','s-social',2.563,'סושיאל','brand/bumash-post.jpg','סרטוני סיכום קצרים מהאירוע, ערוכים לרשתות ומוכנים לשיתוף עם ההורים, הקהילה והעוקבים.',['רילס סיכום אירוע','סטוריז מהאירוע','קליפים קצרים לפרסום','גרסאות לרשתות']],
+];
+$('svl').innerHTML = svc.map(([ic,img,w,t,pk,d,l],k)=>`<article class="sv reveal"><div class="no">0${k+1}<b>${I[ic]}</b></div><h3><img class="t nm" src="img/type/${img}.png" alt="${t}" style="--w:${w}" loading="lazy"></h3><div class="desc"><p>${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="pic"><img src="img/${pk}" alt="" loading="lazy"></div></article>`).join('');
+/* portfolio: one place for everything */
+const CATS = [['all','הכול'],['video','וידאו'],['design','עיצוב גרפי'],['brand','לוגו ומיתוג'],['photo','צילום']];
+const YT = id => 'https://www.youtube.com/watch?v='+id;
+const IG = id => 'https://www.instagram.com/reel/'+id+'/';
+const W = [
+ // [cat, thumb, title, sub, kind, src]
+ ['video','yt/Fa5tQ9QFrU0.jpg','אליהו הרצל ברבי','סרט קצר · יחד עם רעות','yt',YT('Fa5tQ9QFrU0')],
+ ['video','ig/DXbUuBnAgRq.jpg','תפילת יום העצמאות 78','רילס · אינסטגרם','ig',IG('DXbUuBnAgRq')],
+ ['design','work/f-gala.jpg','Gala 25','מוסדות אור וישועה'],
+ ['photo','ph/e1.jpg','כנס מרכז ישיבות ואולפנות','בני עקיבא'],
+ ['design','work/f-openday.jpg','יום פתוח להורים','ת״ת כנפי אלישע'],
+ ['video','ig/DdItfsLiLBX.jpg','סיכום שנה · R.E.L','רילס · אינסטגרם','ig',IG('DdItfsLiLBX')],
+ ['video','yt/9bSUwpcbSB0.jpg','החלום של קופל','סרטון מיתוג · תנועת אריאל','yt',YT('9bSUwpcbSB0')],
+ ['brand','brand/bumash-flyer.jpg','בומש וערן','מיתוג והזמנה להרצאה'],
+ ['video','ig/DWe-DMHjV2G.jpg','כולנו כאחד','ערב לכבוד חג הפסח · רילס','ig',IG('DWe-DMHjV2G')],
+ ['video','yt/9w0F-oSae7c.jpg','להיות ביבנה ב-60 שניות','תדמית · ישיבת יבנה חיפה','yt',YT('9w0F-oSae7c')],
+ ['design','work/f-avot.jpg','אבות ובנים','ת״ת כנפי אלישע'],
+ ['video','ig/DU9PHa5jB2c.jpg','ישיבת חיפה מלמעלה','אור וישועה · רילס','ig',IG('DU9PHa5jB2c')],
+ ['video','yt/OCikYiT5ZqE.jpg','תלמוד בבלי · מחזור מ״ז','פרומו · ישיבת יבנה חיפה','yt',YT('OCikYiT5ZqE')],
+ ['design','work/f-chavruta.jpg','חברותא בשישי','נוער חיפה'],
+ ['video','ig/DWAC4XxgmiQ.jpg','פורים תשפ״ו','ישיבת חיפה אור וישועה · רילס','ig',IG('DWAC4XxgmiQ')],
+ ['video','yt/2M7Z31q0ijo.jpg','האריות מהכרמל!','קליפ · אריאל חיפה','yt',YT('2M7Z31q0ijo')],
+ ['photo','ph/e4.jpg','פאנל','כנס בני עקיבא'],
+ ['video','ig/DYWyvDSCNqZ.jpg','עולים לירושלים','ריקודגלים תשפ״ו · רילס','ig',IG('DYWyvDSCNqZ')],
+ ['video','yt/9RNpRigLFag.jpg','באנו ברבאק!','שיר חודש ארגון','yt',YT('9RNpRigLFag')],
+ ['design','work/f-kayitz.jpg','עושים קיץ','תנועת אריאל סניף חיפה'],
+ ['video','ig/DYKsnceC9YO.jpg','מסיבת סיום בר מצווה','בני עקיבא חיפה · רילס','ig',IG('DYKsnceC9YO')],
+ ['design','work/f-shiur.jpg','שיעור לבני הנוער','קהילת אור וישועה'],
+ ['design','work/w02.jpg','היכל אליהו מאיר','בית מדרש'],
+ ['video','yt/rn9XrGL6trs.jpg','טקס שנתיים לחרבות ברזל','תיעוד טקס','yt',YT('rn9XrGL6trs')],
+ ['design','work/w01.jpg','הכנסת ספר תורה','הזמנה'],
+ ['brand','brand/bumash-post.jpg','בומש וערן','פוסט לרשתות'],
+ ['design','work/w06.jpg','הפנינג פסח','פלאייר'],
+ ['brand','brand/kilshtok-2.jpg','קילשטוק','גרסה בשחור'],
+ ['design','work/w05.jpg','חוג פיוטים','פלאייר'],
+];
+const LABEL = Object.fromEntries(CATS);
+$('filters').innerHTML = CATS.map(([k,n],i)=>`<button role="tab" class="${i?'':'on'}" data-f="${k}">${n} <small>${k==='all'?W.length:W.filter(x=>x[0]===k).length}</small></button>`).join('');
+let cur = W;
+function draw(f){
+  cur = f==='all'?W:W.filter(x=>x[0]===f);
+  $('tiles').innerHTML = cur.map(([c,th,t,s,kind],i)=>`<figure class="tile${c==='design'||c==='brand'?' top':''}" data-i="${i}" style="animation-delay:${Math.min(i,18)*28}ms"><img src="img/${th}" alt="${t}" loading="lazy">${kind?`<span class="kind">${PLAY}</span>`:''}<figcaption class="cap">${t}<small>${s}</small></figcaption></figure>`).join('');
+}
+draw('all');
+$('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
+  document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b)); draw(b.dataset.f);});
+const lb=$('lb'), media=lb.querySelector('.media'), meta=lb.querySelector('.meta'); let li=0;
+function show(i){li=(i+cur.length)%cur.length;const [c,th,t,s,kind,src]=cur[li];
+  if(kind==='mp4') media.innerHTML=`<video src="${src}" poster="img/${th}" controls autoplay playsinline controlslist="nodownload"></video>`;
+  else media.innerHTML=`<img src="img/${th}" alt="${t}">`;
+  meta.innerHTML=`<p>${t}<small>${s}</small></p>`+(kind==='yt'||kind==='ig'?`<a class="cta" href="${src}" target="_blank" rel="noopener">${PLAY}${kind==='ig'?'לצפייה באינסטגרם':'לצפייה ביוטיוב'}</a>`:'');}
+$('tiles').addEventListener('click',e=>{const f=e.target.closest('figure');if(!f)return;show(+f.dataset.i);lb.showModal();});
+lb.addEventListener('close',()=>media.innerHTML='');
+lb.querySelector('.x').onclick=()=>lb.close();
+lb.querySelector('.prev').onclick=()=>show(li-1);
+lb.querySelector('.next').onclick=()=>show(li+1);
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+addEventListener('keydown',e=>{if(!lb.open)return;if(e.key==='ArrowLeft')show(li+1);if(e.key==='ArrowRight')show(li-1);});
+
+/* form */
+const need=['צילום וידאו','סטילס','עריכה','עיצוב','סושיאל','הגברה','הפקה מלאה'];
+$('chips').innerHTML = need.map((n,i)=>`<label><input type="checkbox" id="fn${i}" name="fn${i}" value="${n}"><span>${n}</span></label>`).join('');
+$('f').addEventListener('submit',e=>{e.preventDefault();
+  const picks=need.filter((_,i)=>$('fn'+i).checked);
+  const lines=['היי אריאל, הגעתי מהאתר 👋'];
+  if($('fname').value.trim())lines.push('שם: '+$('fname').value.trim());
+  if($('ftype').value)lines.push('סוג: '+$('ftype').value);
+  if(picks.length)lines.push('צריך: '+picks.join(', '));
+  if($('fdate').value)lines.push('תאריך: '+$('fdate').value.split('-').reverse().join('.'));
+  if($('fmsg').value.trim())lines.push($('fmsg').value.trim());
+  window.open('https://wa.me/972532704698?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener');
+});
+
+/* header + reveal + year */
+const hdr=$('hdr');addEventListener('scroll',()=>hdr.classList.toggle('solid',scrollY>40),{passive:true});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+$('yr').textContent=new Date().getFullYear();
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
