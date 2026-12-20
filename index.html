@@ -147,11 +147,11 @@ section{padding:140px 0}
 .marq{position:relative;overflow:hidden;padding:34px 0;
   -webkit-mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
 .marq .track{display:flex;width:max-content;animation:tick 40s linear infinite}
-.marq .set{display:flex;gap:20px;padding-inline-end:20px}
-.lg{flex:none;width:220px;height:132px;background:#fff;border:0;border-radius:3px;display:grid;place-items:center;padding:20px 26px;position:relative;transition:border-color .3s}
-.lg img{max-width:100%;max-height:92px;width:auto;object-fit:contain;mix-blend-mode:multiply}
+.marq .set{display:flex;align-items:center;gap:64px;padding-inline-end:64px}
+.lg{flex:none;height:110px;display:grid;place-items:center;position:relative}
+.lg img{height:auto;max-height:96px;max-width:190px;width:auto;object-fit:contain;mix-blend-mode:multiply}
 .clients .more{margin-top:40px;text-align:center;font-size:16.5px;color:#6b665d}
-@media (max-width:640px){.lg{width:160px;height:100px;padding:14px 18px}.lg img{max-height:68px}}
+@media (max-width:640px){.marq .set{gap:40px;padding-inline-end:40px}.lg{height:80px}.lg img{max-height:70px;max-width:140px}}
 
 /* services: big editorial list */
 .svl{border-top:1px solid var(--line)}
@@ -203,7 +203,9 @@ dialog .media img,dialog .media video{max-width:92vw;max-height:80vh;width:auto;
 dialog .fr{position:relative;margin-inline:auto;background:#000;border-radius:8px;overflow:hidden}
 dialog .fr iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 dialog .fr.yt{width:min(92vw,calc(78vh * 16 / 9));aspect-ratio:16/9}
-dialog .fr.ig{width:min(92vw,400px);height:min(80vh,720px);background:#fff}
+dialog .fr.ig{width:min(92vw,400px);height:min(74vh,720px);background:#fff}
+dialog .x{z-index:5}
+@media (max-width:640px){dialog .media{margin-top:64px}}
 dialog .meta{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:14px;flex-wrap:wrap;text-align:center}
 dialog .meta p{font-weight:700}
 dialog .meta small{color:var(--y);font-weight:600;margin-inline-start:8px}
@@ -367,7 +369,7 @@ footer .copy a:hover{color:var(--w)}
       <div>
         <div class="lbl"><b>02</b> שירותים</div>
         <img class="t hand" src="img/type/h-whatido.png" alt="מה אני עושה" style="--w:6.2">
-        <h2 class="row"><img class="t big" src="img/type/h-seven.png" alt="שבעה שירותים." style="--w:5.25"><img class="t big" src="img/type/h-one.png" alt="הפקה אחת." style="--w:3.925"></h2>
+        <h2 class="row"><img class="t big" src="img/type/h-seven.png" alt="שבעה שירותים." style="--w:5.25"><img class="t big" src="img/type/h-one.png" alt="הפקה אחת." style="--w:3.925;margin-bottom:calc(var(--fs) * -.1)"></h2>
       </div>
     </div>
     <div class="svl" id="svl"></div>
@@ -653,7 +655,7 @@ function show(i){li=(i+cur.length)%cur.length;const [c,th,t,s,kind,src]=cur[li];
   else if(kind==='yt'){const id=src.split('v=')[1].split('&')[0];media.innerHTML=`<div class="fr yt"><iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1" title="${t}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`;}
   else if(kind==='ig'){const id=src.split('/reel/')[1].replace('/','');media.innerHTML=`<div class="fr ig"><iframe src="https://www.instagram.com/p/${id}/embed/" title="${t}" allow="autoplay; encrypted-media; fullscreen" allowfullscreen scrolling="no"></iframe></div>`;}
   else media.innerHTML=`<img src="img/${th}" alt="${t}">`;
-  meta.innerHTML=`<p>${t}<small>${s}</small></p>`+(kind==='ig'?`<a class="cta ghost" href="${src}" target="_blank" rel="noopener">${PLAY}לפתוח באינסטגרם</a>`:'');}
+  meta.innerHTML=`<p>${t}<small>${s}</small></p>`;}
 $('tiles').addEventListener('click',e=>{const f=e.target.closest('figure');if(!f)return;show(+f.dataset.i);lb.showModal();});
 lb.addEventListener('close',()=>media.innerHTML='');
 lb.querySelector('.x').onclick=()=>lb.close();
