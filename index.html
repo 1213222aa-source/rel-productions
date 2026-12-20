@@ -382,6 +382,7 @@ footer .copy a:hover{color:var(--w)}
       <div class="filters" id="filters" role="tablist"></div>
     </div>
     <div class="tiles" id="tiles"></div>
+    <div style="text-align:center;margin-top:34px"><button class="cta" id="moreWork" type="button">עוד עבודות ↓</button></div>
     <div class="foot">
       <a class="cta ghost" href="https://www.youtube.com/@R.E.L123/videos" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" style="width:26px;height:26px"><rect x="1.5" y="5" width="21" height="14" rx="4.5" fill="#f9c23d"/><path d="M10 9v6l5.2-3z" fill="#0b0b0b"/></svg>עוד סרטונים ביוטיוב ←</a>
       <a class="cta ghost" href="https://www.instagram.com/r.e.l_productions/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="#f9c23d" stroke-width="2.2" style="width:22px;height:22px"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="#f9c23d" stroke="none"/></svg>עוד עבודות באינסטגרם ←</a>
@@ -525,22 +526,132 @@ const W = [
  ['design','work/w06.jpg','הפנינג פסח','פלאייר'],
  ['brand','brand/kilshtok-2.jpg','קילשטוק','גרסה בשחור'],
  ['design','work/w05.jpg','חוג פיוטים','פלאייר'],
+ // כל התוכן מהאינסטגרם
+ ['photo','ig/DeEb3k1gv4v.jpg','הכנסת ספר תורה','צילום סטילס','ig',IG('DeEb3k1gv4v')],
+ ['video','ig/Dd_Dagqz4YN.jpg','קרובים #2','כולנו כאחד · רילס','ig',IG('Dd_Dagqz4YN')],
+ ['video','ig/Dc3DiSzitX8.jpg','הפקת ערב','במה ותאורה · רילס','ig',IG('Dc3DiSzitX8')],
+ ['video','ig/Dc3DeA8CJbL.jpg','סליחות','כולנו כאחד · רילס','ig',IG('Dc3DeA8CJbL')],
+ ['photo','ig/Dc3DutbAm2o.jpg','סליחות','כולנו כאחד · צילום אירוע','ig',IG('Dc3DutbAm2o')],
+ ['video','ig/DcZHdH2CANe.jpg','תפילה בבית הכנסת','רילס','ig',IG('DcZHdH2CANe')],
+ ['video','ig/DcR0uN1ClGg.jpg','שיעור בבית המדרש','רילס','ig',IG('DcR0uN1ClGg')],
+ ['video','ig/DbDZR-BCZYo.jpg','צעדת האלפים','רילס','ig',IG('DbDZR-BCZYo')],
+ ['video','ig/DbDZGHgiw5e.jpg','צעדת האלפים','חלק ב׳ · רילס','ig',IG('DbDZGHgiw5e')],
+ ['photo','ig/DbDZMoPgsPU.jpg','ערב לימוד','צילום אירוע','ig',IG('DbDZMoPgsPU')],
+ ['video','ig/Dad7itFi_c5.jpg','אירוע בטבע','רילס','ig',IG('Dad7itFi_c5')],
+ ['video','ig/Dad7lPNCY-o.jpg','הרצאה על הבמה','רילס','ig',IG('Dad7lPNCY-o')],
+ ['video','ig/DaQqoryiUXp.jpg','מסע פתיחת קיץ','רילס','ig',IG('DaQqoryiUXp')],
+ ['video','ig/DaQqjxtio91.jpg','מסע פתיחת קיץ','חלק ב׳ · רילס','ig',IG('DaQqjxtio91')],
+ ['video','ig/DaLkwXDi3fR.jpg','יוצאים לקיץ','רילס','ig',IG('DaLkwXDi3fR')],
+ ['video','ig/DZXUGnatRG-.jpg','ביתא','רילס','ig',IG('DZXUGnatRG-')],
+ ['video','ig/DZXUEjhOycN.jpg','למידה בחוץ','רילס','ig',IG('DZXUEjhOycN')],
+ ['video','ig/DY1XSvbC5Oo.jpg','עולים להר עיבל','רילס','ig',IG('DY1XSvbC5Oo')],
+ ['photo','ig/DYiH0D7gksa.jpg','כנס ולימוד','צילום אירוע','ig',IG('DYiH0D7gksa')],
+ ['video','ig/DYiHtryi5kW.jpg','ליל שבועות','רילס','ig',IG('DYiHtryi5kW')],
+ ['video','ig/DYekGM9CO9Q.jpg','בחינוך יוצא מהכלל','בשבע · ראיון · רילס','ig',IG('DYekGM9CO9Q')],
+ ['photo','ig/DYc7oOvC_4O.jpg','כולנו כאחד','צילום אירוע','ig',IG('DYc7oOvC_4O')],
+ ['video','ig/DYcRMRRin2t.jpg','דוכן גלידות','רילס','ig',IG('DYcRMRRin2t')],
+ ['photo','ig/DYWysZLikl0.jpg','ריקודגלים','צילום אירוע','ig',IG('DYWysZLikl0')],
+ ['photo','ig/DYKa2yFggzN.jpg','אירוע בישיבה','צילום אירוע','ig',IG('DYKa2yFggzN')],
+ ['video','ig/DX9R8dkx356.jpg','ל״ג בעומר','רילס','ig',IG('DX9R8dkx356')],
+ ['video','ig/DX9SA1uRFtF.jpg','ל״ג בעומר','מתנפחים · רילס','ig',IG('DX9SA1uRFtF')],
+ ['video','ig/DXfGZfGgsT0.jpg','יום העצמאות','אור וישועה · רילס','ig',IG('DXfGZfGgsT0')],
+ ['photo','ig/DXbZ75YjfuY.jpg','תפילת יום העצמאות','צילום אירוע','ig',IG('DXbZ75YjfuY')],
+ ['photo','ig/DXbUwFMgp8t.jpg','יום העצמאות','צילום אירוע','ig',IG('DXbUwFMgp8t')],
+ ['video','ig/DXY5pRlAplf.jpg','יום הזיכרון · 30,961','רילס','ig',IG('DXY5pRlAplf')],
+ ['video','ig/DXXfX5zgoil.jpg','טקס יום הזיכרון','רילס','ig',IG('DXXfX5zgoil')],
+ ['photo','ig/DXXfcVSgtd6.jpg','ערב כולנו כאחד','צילום אירוע','ig',IG('DXXfcVSgtd6')],
+ ['video','ig/DXJ08QwggpC.jpg','פסח','הרבנות רמת גן · רילס','ig',IG('DXJ08QwggpC')],
+ ['photo','ig/DWfCnHJguhJ.jpg','כולנו כאחד · פסח תשפ״ו','צילום אירוע','ig',IG('DWfCnHJguhJ')],
+ ['video','ig/DWAC16JAj8I.jpg','פורים','הכנות · רילס','ig',IG('DWAC16JAj8I')],
+ ['video','ig/DWACzVUgiVP.jpg','פורים תשפ״ו','רילס','ig',IG('DWACzVUgiVP')],
+ ['video','ig/DUxYhrhAuZh.jpg','תלמוד בבלי · מחזור מ״ז','רילס','ig',IG('DUxYhrhAuZh')],
+ ['video','ig/DUSkEWQghB7.jpg','מסע ט״ו בשבט','תנועת אריאל · רילס','ig',IG('DUSkEWQghB7')],
+ ['video','ig/DUSjdgPAs08.jpg','מסע ט״ו בשבט','חלק ב׳ · רילס','ig',IG('DUSjdgPAs08')],
+ ['video','ig/DUSjzD4AprT.jpg','מסע ט״ו בשבט','חלק ג׳ · רילס','ig',IG('DUSjzD4AprT')],
+ ['video','ig/DUSjj27An_w.jpg','מסע ט״ו בשבט','חלק ד׳ · רילס','ig',IG('DUSjj27An_w')],
+ ['video','ig/DUSjxE3AnQW.jpg','מסע ט״ו בשבט','חלק ה׳ · רילס','ig',IG('DUSjxE3AnQW')],
+ ['photo','ig/DUSj8B2glgj.jpg','מסע ט״ו בשבט','צילום','ig',IG('DUSj8B2glgj')],
+ ['video','ig/DUSjZAUAlgj.jpg','מסע ט״ו בשבט','חלק ו׳ · רילס','ig',IG('DUSjZAUAlgj')],
+ ['photo','ig/DTqp7U7DVvD.jpg','כנס רבנים','צילום אירוע','ig',IG('DTqp7U7DVvD')],
+ ['video','ig/DS-60i1DeZ0.jpg','בת מצווה','רילס','ig',IG('DS-60i1DeZ0')],
+ ['video','ig/DS-MfbAAqc_.jpg','במה ותאורה','רילס','ig',IG('DS-MfbAAqc_')],
+ ['video','ig/DS-MZfVgnf9.jpg','אירוע ספורט','רילס','ig',IG('DS-MZfVgnf9')],
+ ['video','ig/DS648VnAvbE.jpg','שנה של יצירה','R.E.L · רילס','ig',IG('DS648VnAvbE')],
+ ['video','ig/DSs9Qr8DT47.jpg','חתונה · איתן ושיראל','רילס','ig',IG('DSs9Qr8DT47')],
+ ['video','ig/DSmvLn0ApSy.jpg','בומש וערן','רילס','ig',IG('DSmvLn0ApSy')],
+ ['design','ig/DSmvTdmggB4.jpg','בומש וערן','פלאייר','ig',IG('DSmvTdmggB4')],
+ ['video','ig/DSXP2RvDJGi.jpg','הזמנה לערב','רילס','ig',IG('DSXP2RvDJGi')],
+ ['video','ig/DSW70CKjaUV.jpg','הצגת חנוכה · אסי ויונתן','סרטון מיתוג · רילס','ig',IG('DSW70CKjaUV')],
+ ['photo','ig/DSTQXCDAudU.jpg','כולנו כאחד · חנוכה','צילום אירוע','ig',IG('DSTQXCDAudU')],
+ ['video','ig/DSTHirujVME.jpg','כולנו כאחד · חנוכה','רילס','ig',IG('DSTHirujVME')],
+ ['photo','ig/DSQnt7tDXF9.jpg','הדלקת נרות · גרעין הדר','צילום','ig',IG('DSQnt7tDXF9')],
+ ['photo','ig/DSOKbjngrQv.jpg','אזכרה לאחיה דסקל הי״ד','צילום','ig',IG('DSOKbjngrQv')],
+ ['video','ig/DSGExQ6DfG8.jpg','צעדת תשפ״ו','ישיבת יבנה · רילס','ig',IG('DSGExQ6DfG8')],
+ ['video','ig/DRZtNksAlz8.jpg','מופעי תשפ״ו','רילס','ig',IG('DRZtNksAlz8')],
+ ['video','ig/DRZsRkAgnvy.jpg','מופעי תשפ״ו','חלק ב׳ · רילס','ig',IG('DRZsRkAgnvy')],
+ ['photo','ig/DRZsS-Tgiht.jpg','אירוע באולם ספורט','צילום','ig',IG('DRZsS-Tgiht')],
+ ['video','ig/DRZsNoEAutT.jpg','מופעי תשפ״ו','חלק ג׳ · רילס','ig',IG('DRZsNoEAutT')],
+ ['video','ig/DQuRO2UDHY-.jpg','האריות מהכרמל','קליפ חודש ארגון · רילס','ig',IG('DQuRO2UDHY-')],
+ ['design','ig/DQEgPsRAnIH.jpg','שוק חנוכה','פלאייר','ig',IG('DQEgPsRAnIH')],
+ ['design','ig/DQEgO5TgqLz.jpg','הפנינג פסח','פלאייר','ig',IG('DQEgO5TgqLz')],
+ ['design','ig/DQEgOF6gnpK.jpg','חוג פיוטים','פלאייר','ig',IG('DQEgOF6gnpK')],
+ ['design','ig/DQEgNVgAjHX.jpg','אימון כדורסל','פלאייר','ig',IG('DQEgNVgAjHX')],
+ ['design','ig/DQEgL9LAsZL.jpg','עושים קיץ','פלאייר','ig',IG('DQEgL9LAsZL')],
+ ['design','ig/DQEgJZUghu8.jpg','היכל אליהו מאיר','פלאייר','ig',IG('DQEgJZUghu8')],
+ ['design','ig/DQEgI7UgsTa.jpg','הכנסת ספר תורה','הזמנה','ig',IG('DQEgI7UgsTa')],
+ ['design','ig/DQEgICXAiQV.jpg','חידון קליקרים','פלאייר','ig',IG('DQEgICXAiQV')],
+ ['design','ig/DQEgHlYAivO.jpg','הזמנה לאירוע','פלאייר','ig',IG('DQEgHlYAivO')],
+ ['design','ig/DQEgHgqgpWK.jpg','תשובתם היית לנצח','פלאייר','ig',IG('DQEgHgqgpWK')],
+ ['video','ig/DQDwK2iAlNG.jpg','סיכום חגי תשרי','המועצה הדתית רמת גן · רילס','ig',IG('DQDwK2iAlNG')],
+ ['video','ig/DPvt1hTDCRG.jpg','הושענוער #1','רילס','ig',IG('DPvt1hTDCRG')],
+ ['video','ig/DONuKKngrs_.jpg','מופע סליחות','כולנו כאחד · רילס','ig',IG('DONuKKngrs_')],
+ ['design','ig/DONuFNUgrWB.jpg','כולנו כאחד','פלאייר','ig',IG('DONuFNUgrWB')],
+ ['video','ig/DOGkSz8Ao-5.jpg','ישיבת יבנה','רילס','ig',IG('DOGkSz8Ao-5')],
+ ['design','ig/DNtJP-kxOgb.jpg','היכל אליהו מאיר','פלאייר','ig',IG('DNtJP-kxOgb')],
+ ['design','ig/DNp3kO2C60J.jpg','חידון קליקרים','פוסט סיכום','ig',IG('DNp3kO2C60J')],
+ ['video','ig/DNp0zoNC1LA.jpg','הקמה. אירוע. קיפול.','שבע שעות בדקה · רילס','ig',IG('DNp0zoNC1LA')],
+ ['video','ig/DNp0nR9ixNJ.jpg','סיכום שנה תשפ״ה','סניף חיפה · רילס','ig',IG('DNp0nR9ixNJ')],
+ ['video','ig/DMzh6b4iI0M.jpg','עושים קיץ','רילס','ig',IG('DMzh6b4iI0M')],
+ ['design','ig/DLrry8xCXbp.jpg','חברותא בשישי','פלאייר','ig',IG('DLrry8xCXbp')],
+ ['photo','ig/DLZq_zvCeOA.jpg','חברותא בשישי','צילום','ig',IG('DLZq_zvCeOA')],
+ ['video','ig/DLRnSs9ilWZ.jpg','כולנו כאחד','רילס','ig',IG('DLRnSs9ilWZ')],
+ ['photo','ig/DLRm76bi0ID.jpg','מאחורי המצלמה','צילום','ig',IG('DLRm76bi0ID')],
+ ['design','ig/DLRm6BiiQDj.jpg','מזמינים תכלת לחיפה','פלאייר','ig',IG('DLRm6BiiQDj')],
+ ['design','ig/DLRm2g2ituf.jpg','עיצוב בכתב יד','פלאייר','ig',IG('DLRm2g2ituf')],
+ ['brand','ig/DLRmynViL3_.jpg','כולנו כאחד','לוגו','ig',IG('DLRmynViL3_')],
+ ['video','ig/DJ3hTDSNbfi.jpg','הקצב של הלב','תפילה באהבה · רילס','ig',IG('DJ3hTDSNbfi')],
+ ['design','ig/DJ2iHjsis3y.jpg','עולם חסד יבנה','עיצוב חולצה','ig',IG('DJ2iHjsis3y')],
+ ['design','ig/DJ2iGrQiC0N.jpg','שבועות · כולנו כאחד','פלאייר','ig',IG('DJ2iGrQiC0N')],
+ ['video','ig/DJTIALPoEYC.jpg','השפה של הלב','תפילה באהבה · רילס','ig',IG('DJTIALPoEYC')],
+ ['video','ig/DJHvx7jiZUR.jpg','קליפ חודש ארגון תשפ״ה','תנועת אריאל חיפה · רילס','ig',IG('DJHvx7jiZUR')],
+ ['video','ig/DJHvm0ki-nW.jpg','צילום לילה','רילס','ig',IG('DJHvm0ki-nW')],
+ ['video','ig/DJHvEFsCf9I.jpg','הרב יהודה בן עטר','תפילת יום העצמאות · רילס','ig',IG('DJHvEFsCf9I')],
+ ['design','ig/DJHjv3GCViM.jpg','יום כיף ישיבת יבנה','פלאייר','ig',IG('DJHjv3GCViM')],
+ ['design','ig/DJHjukBCaZ6.jpg','תשובתם היית לנצח','פלאייר','ig',IG('DJHjukBCaZ6')],
+ ['video','ig/DJHjn88CIvw.jpg','ערב לנוער הדתי בחיפה','רילס','ig',IG('DJHjn88CIvw')],
+ ['design','ig/DJHjlYgCc7f.jpg','ערב זיכרון','פלאייר','ig',IG('DJHjlYgCc7f')],
+ ['design','ig/DJHjdgSChVp.jpg','אליהו מאיר אחונה ז״ל','עיצוב לזכרו','ig',IG('DJHjdgSChVp')],
+ ['video','ig/DJHitx6izep.jpg','כנפי אלישע','כתיבה, הפקה, צילום ועריכה · רילס','ig',IG('DJHitx6izep')],
 ];
 const LABEL = Object.fromEntries(CATS);
 $('filters').innerHTML = CATS.map(([k,n],i)=>`<button role="tab" class="${i?'':'on'}" data-f="${k}">${n} <small>${k==='all'?W.length:W.filter(x=>x[0]===k).length}</small></button>`).join('');
 let cur = W;
-function draw(f){
+let shown=24;
+function draw(f,keep){
+  if(!keep) shown=24;
   cur = f==='all'?W:W.filter(x=>x[0]===f);
-  $('tiles').innerHTML = cur.map(([c,th,t,s,kind],i)=>`<figure class="tile${c==='design'||c==='brand'?' top':''}" data-i="${i}" style="animation-delay:${Math.min(i,18)*28}ms"><img src="img/${th}" alt="${t}" loading="lazy">${kind?`<span class="kind">${PLAY}</span>`:''}<figcaption class="cap">${t}<small>${s}</small></figcaption></figure>`).join('');
+  $('moreWork').hidden = cur.length<=shown;
+  $('tiles').innerHTML = cur.slice(0,shown).map(([c,th,t,s,kind],i)=>`<figure class="tile${c==='design'||c==='brand'?' top':''}" data-i="${i}" style="animation-delay:${Math.min(i,18)*28}ms"><img src="img/${th}" alt="${t}" loading="lazy">${kind?`<span class="kind">${PLAY}</span>`:''}<figcaption class="cap">${t}<small>${s}</small></figcaption></figure>`).join('');
 }
 draw('all');
 $('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;
   document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b)); draw(b.dataset.f);});
+$('moreWork').addEventListener('click',()=>{shown+=24;draw(document.querySelector('#filters .on').dataset.f,true);});
 const lb=$('lb'), media=lb.querySelector('.media'), meta=lb.querySelector('.meta'); let li=0;
 function show(i){li=(i+cur.length)%cur.length;const [c,th,t,s,kind,src]=cur[li];
   if(kind==='mp4') media.innerHTML=`<video src="${src}" poster="img/${th}" controls autoplay playsinline controlslist="nodownload"></video>`;
   else if(kind==='yt'){const id=src.split('v=')[1].split('&')[0];media.innerHTML=`<div class="fr yt"><iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1" title="${t}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`;}
-  else if(kind==='ig'){const id=src.split('/reel/')[1].replace('/','');media.innerHTML=`<div class="fr ig"><iframe src="https://www.instagram.com/reel/${id}/embed/" title="${t}" allow="autoplay; encrypted-media; fullscreen" allowfullscreen scrolling="no"></iframe></div>`;}
+  else if(kind==='ig'){const id=src.split('/reel/')[1].replace('/','');media.innerHTML=`<div class="fr ig"><iframe src="https://www.instagram.com/p/${id}/embed/" title="${t}" allow="autoplay; encrypted-media; fullscreen" allowfullscreen scrolling="no"></iframe></div>`;}
   else media.innerHTML=`<img src="img/${th}" alt="${t}">`;
   meta.innerHTML=`<p>${t}<small>${s}</small></p>`+(kind==='ig'?`<a class="cta ghost" href="${src}" target="_blank" rel="noopener">${PLAY}לפתוח באינסטגרם</a>`:'');}
 $('tiles').addEventListener('click',e=>{const f=e.target.closest('figure');if(!f)return;show(+f.dataset.i);lb.showModal();});
