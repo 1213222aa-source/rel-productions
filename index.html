@@ -200,6 +200,10 @@ section{padding:140px 0}
 dialog{border:0;padding:0;background:transparent;max-width:94vw;max-height:94vh;margin:auto;color:var(--w)}
 dialog::backdrop{background:#000000e6;backdrop-filter:blur(8px)}
 dialog .media img,dialog .media video{max-width:92vw;max-height:80vh;width:auto;border-radius:6px;margin-inline:auto;background:#000}
+dialog .fr{position:relative;margin-inline:auto;background:#000;border-radius:8px;overflow:hidden}
+dialog .fr iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+dialog .fr.yt{width:min(92vw,calc(78vh * 16 / 9));aspect-ratio:16/9}
+dialog .fr.ig{width:min(92vw,400px);height:min(80vh,720px);background:#fff}
 dialog .meta{display:flex;align-items:center;justify-content:center;gap:16px;margin-top:14px;flex-wrap:wrap;text-align:center}
 dialog .meta p{font-weight:700}
 dialog .meta small{color:var(--y);font-weight:600;margin-inline-start:8px}
@@ -535,8 +539,10 @@ $('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(
 const lb=$('lb'), media=lb.querySelector('.media'), meta=lb.querySelector('.meta'); let li=0;
 function show(i){li=(i+cur.length)%cur.length;const [c,th,t,s,kind,src]=cur[li];
   if(kind==='mp4') media.innerHTML=`<video src="${src}" poster="img/${th}" controls autoplay playsinline controlslist="nodownload"></video>`;
+  else if(kind==='yt'){const id=src.split('v=')[1].split('&')[0];media.innerHTML=`<div class="fr yt"><iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1" title="${t}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`;}
+  else if(kind==='ig'){const id=src.split('/reel/')[1].replace('/','');media.innerHTML=`<div class="fr ig"><iframe src="https://www.instagram.com/reel/${id}/embed/" title="${t}" allow="autoplay; encrypted-media; fullscreen" allowfullscreen scrolling="no"></iframe></div>`;}
   else media.innerHTML=`<img src="img/${th}" alt="${t}">`;
-  meta.innerHTML=`<p>${t}<small>${s}</small></p>`+(kind==='yt'||kind==='ig'?`<a class="cta" href="${src}" target="_blank" rel="noopener">${PLAY}${kind==='ig'?'לצפייה באינסטגרם':'לצפייה ביוטיוב'}</a>`:'');}
+  meta.innerHTML=`<p>${t}<small>${s}</small></p>`+(kind==='ig'?`<a class="cta ghost" href="${src}" target="_blank" rel="noopener">${PLAY}לפתוח באינסטגרם</a>`:'');}
 $('tiles').addEventListener('click',e=>{const f=e.target.closest('figure');if(!f)return;show(+f.dataset.i);lb.showModal();});
 lb.addEventListener('close',()=>media.innerHTML='');
 lb.querySelector('.x').onclick=()=>lb.close();
