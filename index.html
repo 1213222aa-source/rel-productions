@@ -469,6 +469,7 @@ const clients = [
   ['c15.jpg','המועצה הדתית רמת גן'],['c01.png','אולפנת בני עקיבא סגולה'],['c07.png','אולפנת רננה'],['c10.png','מדליקים תקשר'],
   ['c08.png','נושמים עוצמה'],['c06.png','צמד ברזל'],
   ['c11.jpg','קילשטוק'],['c12.jpg','בומש וערן'],
+  ['c17.png','כולנו כאחד, הנוער הדתי לאומי של חיפה'],['c18.png','חיים תורה, בני עקיבא'],
 ];
 const set = (hide)=>`<div class="set"${hide?' aria-hidden="true"':''}>${clients.map(([f,n])=>`<div class="lg" data-n="${n}"><img src="img/clients/${f}" alt="${hide?'':n}"></div>`).join('')}</div>`;
 $('track').innerHTML = set(false) + set(true);
