@@ -154,6 +154,7 @@ section{padding:140px 0}
 .press .pl{flex:none;width:46px;height:46px;border-radius:50%;border:1.5px solid var(--y);display:grid;place-items:center;color:var(--y);transition:background .25s,color .25s}
 .press .ph{flex:none;position:relative;width:168px;border-radius:10px;overflow:hidden;border:1.5px solid var(--y)}
 .press .ph img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform .4s var(--ease)}
+dialog.solo .prev,dialog.solo .next{display:none}
 .press:hover .ph img{transform:scale(1.04)}
 .press .ph .pl{position:absolute;left:8px;bottom:8px;width:36px;height:36px;background:#0b0b0bb3}
 @media (max-width:640px){.press .ph{width:128px}}
@@ -360,7 +361,7 @@ footer .copy a:hover{color:var(--w)}
 <section id="about" class="about">
   <div class="wrap">
     <div class="seal reveal" aria-hidden="true">
-      <svg class="ring" viewBox="0 0 400 400"><defs><path id="cir" d="M200,200 m-182,0 a182,182 0 1,1 364,0 a182,182 0 1,1 -364,0"/></defs><text direction="rtl" text-anchor="middle"><textPath href="#cir" startOffset="50%" textLength="1110" lengthAdjust="spacing">צילום וידאו • עריכה • צילום סטילס • עיצוב גרפי • הגברה • הפקת אירועים • סושיאל • הרצאות •</textPath></text></svg>
+      <svg class="ring" viewBox="0 0 400 400"><defs><path id="cir" d="M200,200 m-182,0 a182,182 0 1,1 364,0 a182,182 0 1,1 -364,0"/></defs><text direction="rtl" text-anchor="middle"><textPath href="#cir" startOffset="50%" textLength="1110" lengthAdjust="spacing">צילום וידאו • עריכה • צילום סטילס • עיצוב גרפי • הגברה • הפקת אירועים • סושיאל • הרצאות וסדנאות •</textPath></text></svg>
       <img src="img/badge.png" alt="">
     </div>
     <div class="about-txt reveal">
@@ -373,7 +374,7 @@ footer .copy a:hover{color:var(--w)}
       <p>מה שחשוב לי פשוט: <strong>תוצר שנראה מקצועי, מחיר הוגן וזמינות אמיתית.</strong> אצלי אתם מדברים ישר איתי, בלי מוקד ובלי תיווך.</p>
       <a class="press" href="https://www.youtube.com/watch?v=G2wU2oBNZe4" target="_blank" rel="noopener">
         <span class="ph"><img src="img/press-besheva.jpg" alt="אריאל נוימן בריאיון באולפן בשבע" width="480" height="360" loading="lazy"><span class="pl"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg></span></span>
-        <span><b>בשבע · ״בחינוך יוצא מהכלל״</b><br>הכתבה עליי, לצפייה ביוטיוב</span>
+        <span><b>בשבע · ״בחינוך יוצא מהכלל״</b><br>הכתבה עליי, לחצו לצפייה</span>
       </a>
     </div>
   </div>
@@ -443,7 +444,7 @@ footer .copy a:hover{color:var(--w)}
           <option>בר/בת מצווה ואירוע משפחתי</option>
           <option>סרטון תדמית או מיתוג לעסק</option>
           <option>עיצוב גרפי בלבד</option>
-          <option>הרצאה או שיעור</option>
+          <option>הרצאה או סדנה</option>
           <option>סיכום אירוע או תוכן לאינסטגרם</option>
           <option>משהו אחר</option>
         </select>
@@ -477,7 +478,7 @@ const $ = id => document.getElementById(id);
 const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>';
 
 /* ticker */
-const words = ['צילום וידאו','עריכה','צילום סטילס','עיצוב גרפי','הגברה','הפקת אירועים','סושיאל','הרצאות'];
+const words = ['צילום וידאו','עריכה','צילום סטילס','עיצוב גרפי','הגברה','הפקת אירועים','סושיאל','הרצאות וסדנאות'];
 const row = words.map(w=>`<span>${w}</span>`).join('');
 $('tick').innerHTML = row.repeat(6);
 
@@ -505,6 +506,7 @@ const I = {
  edit:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><path d="M8.6 7.6 20 18M8.6 16.4 20 6"/></svg>',
  gfx:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18c1.1 0 1.6-.8 1.6-1.6 0-1.2-1-1.4-1-2.5 0-.9.7-1.4 1.6-1.4H17a4 4 0 0 0 4-4c0-4.7-4-8.5-9-8.5Z"/><circle cx="7.5" cy="11" r="1.2" fill="currentColor"/><circle cx="10" cy="7" r="1.2" fill="currentColor"/><circle cx="15" cy="7.5" r="1.2" fill="currentColor"/></svg>',
  phone:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="m10.5 9 4 2.5-4 2.5z" fill="currentColor"/></svg>',
+ teach:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4h18M5 4v11h14V4M12 15v3M8 21l4-3 4 3"/></svg>',
  mic:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4M8 22h8"/></svg>',
  star:'<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 21V9l8-6 8 6v12"/><path d="M9 21v-6h6v6"/><path d="M12 3v3"/></svg>',
 };
@@ -516,7 +518,7 @@ const svc = [
  ['mic','s-sound',2.119,'הגברה','ph/e6.jpg','סאונד נקי שכולם שומעים, מהשורה הראשונה ועד האחרונה.<br>לבר מצוות, בריתות ואירועי חברה.',['מערכת סאונד לאירוע','מיקרופונים לנאומים','מוזיקה ברקע','ליווי טכני כל הערב']],
  ['star','s-events',4.770,'הפקת אירועים','ph/e2.jpg','מהרעיון הראשון ועד שמכבים את האורות. אני מחזיק את כל החוטים כדי שאתם תוכלו פשוט ליהנות.',['תכנון מהרעיון ועד הביצוע','תיאום הצד הטכני','תוכן להקרנה','ליווי צמוד ביום עצמו','השכרת מכונות','השכרת מתנפחים']],
  ['phone','s-social',2.563,'סושיאל','brand/bumash-post.jpg','סיכומי אירועים, דברי תורה, רעיונות ותוכן לאינסטגרם. אני מצלם ועורך, ואתם מקבלים סרטון מוכן להעלאה.',['סיכומי אירועים','צילום דברי תורה','רעיונות לתוכן','רילס וסטוריז']],
- ['mic','s-lectures',2.555,'הרצאות','ph/e3.jpg','הרצאות, שיעורים וערבי עיון. צילום, הגברה והפקה, כדי שהקהל ישמע טוב ושיהיה לכם סרטון לשתף אחר כך.',['צילום הרצאות ושיעורים','הגברה ומיקרופונים','הפקת ערב הרצאה','עריכת קטעים קצרים']],
+ ['teach','s-lectures',5.512,'הרצאות וסדנאות','workshop-story.jpg','״לא רק סטורי״: סדנה והרצאה שאני מעביר על צילום ועריכת וידאו בסמארטפון. לומדים לצלם נכון, לערוך, ויוצאים עם סרטון מוכן לשיתוף.',['צילום בסמארטפון','תסריט, אור וסאונד','עריכה וכתוביות','ליווי גם אחרי הסדנה']],
 ];
 $('svl').innerHTML = svc.map(([ic,img,w,t,pk,d,l],k)=>`<article class="sv reveal"><div class="no">0${k+1}<b>${I[ic]}</b></div><h3><img class="t nm" src="img/type/${img}.png" alt="${t}" style="--w:${w}" loading="lazy"></h3><div class="desc"><p>${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="pic"><img src="img/${pk}" alt="" loading="lazy"></div></article>`).join('');
 /* portfolio: one place for everything */
@@ -536,7 +538,7 @@ const W = [
  ['video','ig/DWe-DMHjV2G.jpg','כולנו כאחד','ערב לכבוד חג הפסח · רילס','ig',IG('DWe-DMHjV2G')],
  ['video','yt/9w0F-oSae7c.jpg','להיות ביבנה ב-60 שניות','תדמית · ישיבת יבנה חיפה','yt',YT('9w0F-oSae7c')],
  ['design','work/f-avot.jpg','אבות ובנים','ת״ת כנפי אלישע'],
- ['video','ig/DU9PHa5jB2c.jpg','סליחה על השו״ת','ישיבת חיפה אור וישועה · רילס','ig',IG('DU9PHa5jB2c')],
+ ['video','ig/DU9PHa5jB2c.jpg','סליחה על השו״ת','ישיבת חיפה אור וישועה','yt',YT('wrEb5A6qQ8Y')],
  ['video','yt/OCikYiT5ZqE.jpg','תלמוד בבלי · מחזור מ״ז','פרומו · ישיבת יבנה חיפה','yt',YT('OCikYiT5ZqE')],
  ['design','work/f-chavruta.jpg','חברותא בשישי','נוער חיפה'],
  ['video','ig/DWAC4XxgmiQ.jpg','פורים תשפ״ו','ישיבת חיפה אור וישועה · רילס','ig',IG('DWAC4XxgmiQ')],
@@ -667,22 +669,26 @@ $('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(
   document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b)); draw(b.dataset.f);});
 $('moreWork').addEventListener('click',()=>{shown+=24;draw(document.querySelector('#filters .on').dataset.f,true);});
 const lb=$('lb'), media=lb.querySelector('.media'), meta=lb.querySelector('.meta'); let li=0;
+const ytFrame=(src,t)=>`<div class="fr yt"><iframe src="https://www.youtube-nocookie.com/embed/${src.split('v=')[1].split('&')[0]}?autoplay=1&rel=0&playsinline=1" title="${t}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`;
 function show(i){li=(i+cur.length)%cur.length;const [c,th,t,s,kind,src]=cur[li];
   if(kind==='mp4') media.innerHTML=`<video src="${src}" poster="img/${th}" controls autoplay playsinline controlslist="nodownload"></video>`;
-  else if(kind==='yt'){const id=src.split('v=')[1].split('&')[0];media.innerHTML=`<div class="fr yt"><iframe src="https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1" title="${t}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`;}
+  else if(kind==='yt')media.innerHTML=ytFrame(src,t);
   else if(kind==='ig'){const id=src.split('/reel/')[1].replace('/','');media.innerHTML=`<div class="fr ig"><iframe src="https://www.instagram.com/p/${id}/embed/" title="${t}" allow="autoplay; encrypted-media; fullscreen" allowfullscreen scrolling="no"></iframe></div>`;}
   else media.innerHTML=`<img src="img/${th}" alt="${t}">`;
   meta.innerHTML=`<p>${t}<small>${s}</small></p>`;}
 $('tiles').addEventListener('click',e=>{const f=e.target.closest('figure');if(!f)return;show(+f.dataset.i);lb.showModal();});
-lb.addEventListener('close',()=>media.innerHTML='');
+lb.addEventListener('close',()=>{media.innerHTML='';lb.classList.remove('solo');});
+/* הכתבה בבשבע נפתחת בנגן שבתוך האתר, בלי חיצים */
+document.querySelector('.press').addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();
+  media.innerHTML=ytFrame(e.currentTarget.href,'בחינוך יוצא מהכלל');meta.innerHTML='<p>״בחינוך יוצא מהכלל״<small>הכתבה בבשבע</small></p>';lb.classList.add('solo');lb.showModal();});
 lb.querySelector('.x').onclick=()=>lb.close();
 lb.querySelector('.prev').onclick=()=>show(li-1);
 lb.querySelector('.next').onclick=()=>show(li+1);
 lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
-addEventListener('keydown',e=>{if(!lb.open)return;if(e.key==='ArrowLeft')show(li+1);if(e.key==='ArrowRight')show(li-1);});
+addEventListener('keydown',e=>{if(!lb.open||lb.classList.contains('solo'))return;if(e.key==='ArrowLeft')show(li+1);if(e.key==='ArrowRight')show(li-1);});
 
 /* form */
-const need=['צילום וידאו','סטילס','עריכה','עיצוב','סושיאל','הגברה','הרצאות','הפקה מלאה'];
+const need=['צילום וידאו','סטילס','עריכה','עיצוב','סושיאל','הגברה','הרצאה או סדנה','הפקה מלאה'];
 $('chips').innerHTML = need.map((n,i)=>`<label><input type="checkbox" id="fn${i}" name="fn${i}" value="${n}"><span>${n}</span></label>`).join('');
 $('f').addEventListener('submit',e=>{e.preventDefault();
   const picks=need.filter((_,i)=>$('fn'+i).checked);
