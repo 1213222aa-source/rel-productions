@@ -238,7 +238,6 @@ dialog .cta{padding:10px 18px;font-size:15px}
 .shelf .ar button:hover{background:var(--y);color:var(--k);border-color:var(--y)}
 .shelf .rowx{--h:190px;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;--g:max(4vw,50vw - 640px);margin-inline:calc(var(--g) * -1);padding-inline:var(--g);scroll-padding-inline:var(--g)}
 .shelf .rowx::-webkit-scrollbar{display:none}
-.shelf.big .rowx{--h:270px}
 .it{flex:none;scroll-snap-align:start;cursor:pointer;width:min-content}
 .it .im{position:relative;height:var(--h);border-radius:6px;overflow:hidden;background:#1d1d1d;width:max-content}
 .it .im img{height:100%;width:auto;max-width:none;min-width:90px;transition:transform .6s var(--ease)}
@@ -246,8 +245,7 @@ dialog .cta{padding:10px 18px;font-size:15px}
 .it .kind{position:absolute;top:8px;right:8px;width:28px;height:28px;border-radius:50%;background:#000a;display:grid;place-items:center;color:var(--y)}.it .kind svg{width:12px;height:12px;margin-right:-2px}
 .it figcaption{font-weight:700;font-size:14.5px;line-height:1.3;margin-top:8px}
 .it figcaption small{display:block;color:var(--mut);font-size:12.5px;font-weight:600;margin-top:2px}
-.shelf.big figcaption{font-size:17px}
-@media (max-width:640px){.shelf{margin-top:30px}.shelf .ar:not([hidden]){display:none}.shelf .rowx{--h:150px;gap:10px}.shelf.big .rowx{--h:178px}.it figcaption{font-size:13px}.it figcaption small{font-size:11.5px}}
+@media (max-width:640px){.shelf{margin-top:30px}.shelf .ar:not([hidden]){display:none}.shelf .rowx{--h:150px;gap:10px}.it figcaption{font-size:13px}.it figcaption small{font-size:11.5px}}
 
 /* promise */
 .promise{background:var(--y);color:var(--k);padding:80px 0 76px;text-align:center}
@@ -295,7 +293,7 @@ form .note{font-size:14px;color:var(--mut);text-align:center}
 footer{border-top:1px solid var(--line);padding:60px 0 46px}
 footer .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:40px;align-items:center}
 footer .logo{height:72px;width:auto}
-footer .bsd{--fs:34px;margin-inline:auto}
+footer .bsd{--fs:34px;margin-inline:auto;filter:brightness(0) invert(1)}
 footer .ph{--fs:44px}
 footer .copy{grid-column:1/-1;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;color:var(--mut);font-size:14.5px;border-top:1px solid var(--line);padding-top:24px}
 footer .copy a:hover{color:var(--w)}
@@ -552,21 +550,32 @@ const W = [
  ['design','work/f-chavruta.jpg','חברותא בשישי','נוער חיפה'],
  ['video','ig/DWAC4XxgmiQ.jpg','פורים תשפ״ו','ישיבת חיפה אור וישועה · רילס','ig',IG('DWAC4XxgmiQ')],
  ['video','yt/2M7Z31q0ijo.jpg','האריות מהכרמל!','קליפ · אריאל חיפה','yt',YT('2M7Z31q0ijo')],
- ['photo','ph/e4.jpg','פאנל','כנס בני עקיבא'],
  ['video','ig/DYWyvDSCNqZ.jpg','עולים לירושלים','ריקודגלים תשפ״ו · רילס','ig',IG('DYWyvDSCNqZ')],
  ['video','yt/9RNpRigLFag.jpg','באנו ברבאק!','שיר חודש ארגון','yt',YT('9RNpRigLFag')],
  ['design','work/f-kayitz.jpg','עושים קיץ','תנועת אריאל סניף חיפה'],
  ['video','ig/DYKsnceC9YO.jpg','מסיבת סיום בר מצווה','בני עקיבא חיפה · רילס','ig',IG('DYKsnceC9YO')],
  ['design','work/f-shiur.jpg','שיעור לבני הנוער','קהילת אור וישועה'],
- ['design','work/w02.jpg','היכל אליהו מאיר','בית מדרש'],
  ['video','yt/rn9XrGL6trs.jpg','טקס שנתיים לחרבות ברזל','תיעוד טקס','yt',YT('rn9XrGL6trs')],
  ['design','work/w01.jpg','הכנסת ספר תורה','הזמנה'],
  ['brand','brand/bumash-post.jpg','בומש וערן','פוסט לרשתות'],
  ['design','work/w06.jpg','הפנינג פסח','פלאייר'],
- ['brand','brand/kilshtok-2.jpg','קילשטוק','גרסה בשחור'],
+ ['brand','brand/kilshtok-1.jpg','קילשטוק','לוגו · גרסה בכתום'],
  ['design','work/w05.jpg','חוג פיוטים','פלאייר'],
+ // עיצובים מהדרייב
+ ['design','work/d-bayamim.jpg','בימים ההם בזמן הזה','כולנו כאחד · ערב חנוכה'],
+ ['brand','work/d-tfila.jpg','תפילה באהבה בדקה','לוגו'],
+ ['design','work/d-shirt-kashav.jpg','טיול שנתי תשפ״ד','עיצוב חולצה'],
+ ['design','work/d-petiha.jpg','ערב פתיחת הנוער','נוער אור וישועה · פלאייר'],
+ ['brand','work/d-susu.jpg','SUSU','לוגו'],
+ ['design','work/d-hidon-pesach.jpg','החידון השנתי בהלכה','ישיבת יבנה חיפה · פוסטר'],
+ ['brand','work/d-bmerev.jpg','בית מדרש ערב','ישיבת יבנה חיפה · לוגו'],
+ ['design','work/d-tzitzit.jpg','אבות ובנים נקשרים לציצית','ישיבת יבנה חיפה · פלאייר'],
+ ['design','work/d-shirt-nekudot.jpg','יש בך הרבה נקודות','עיצוב חולצה · טיול שנתי'],
+ ['design','work/d-melave.jpg','מלווה מלכה','תנועת אריאל סניף חיפה · פלאייר'],
+ ['brand','work/d-bamper.jpg','צוות באמפר','תנועת אריאל חיפה · לוגו'],
+ ['design','work/d-pirkei.jpg','חידון פרקי אבות','תנועת אריאל · פלאייר'],
  // כל התוכן מהאינסטגרם
- ['photo','ig/DeEb3k1gv4v.jpg','הכנסת ספר תורה','צילום סטילס','ig',IG('DeEb3k1gv4v')],
+ ['photo','ig/DeEb3k1gv4v.jpg','שמחת תורה','צילום','ig',IG('DeEb3k1gv4v')],
  ['video','ig/Dd_Dagqz4YN.jpg','הושענוער #2','כולנו כאחד · רילס','ig',IG('Dd_Dagqz4YN')],
  ['video','ig/Dc3DiSzitX8.jpg','הפקת ערב','במה ותאורה · רילס','ig',IG('Dc3DiSzitX8')],
  ['video','ig/Dc3DeA8CJbL.jpg','סליחות בחצות','כולנו כאחד · רילס','ig',IG('Dc3DeA8CJbL')],
@@ -647,7 +656,6 @@ const W = [
  ['photo','ig/DLZq_zvCeOA.jpg','חברותא בשישי','צילום','ig',IG('DLZq_zvCeOA')],
  ['video','ig/DLRnSs9ilWZ.jpg','ערב הכנה לשבועות','כולנו כאחד · רילס','ig',IG('DLRnSs9ilWZ')],
  ['photo','ig/DLRm76bi0ID.jpg','מאחורי המצלמה','צילום','ig',IG('DLRm76bi0ID')],
- ['design','ig/DLRm6BiiQDj.jpg','מזמינים תכלת לחיפה','פלאייר','ig',IG('DLRm6BiiQDj')],
  ['design','ig/DLRm2g2ituf.jpg','שלט לדלת, משפחת כנפי אלישע','עיצוב','ig',IG('DLRm2g2ituf')],
  ['brand','ig/DLRmynViL3_.jpg','כולנו כאחד','לוגו','ig',IG('DLRmynViL3_')],
  ['video','ig/DJ3hTDSNbfi.jpg','הקצב של הלב','תפילה באהבה · רילס','ig',IG('DJ3hTDSNbfi')],
@@ -660,7 +668,6 @@ const W = [
  ['design','ig/DJHjv3GCViM.jpg','יום גיבוש ישיבת יבנה','פלאייר','ig',IG('DJHjv3GCViM')],
  ['video','ig/DJHjn88CIvw.jpg','ערב לנוער הדתי בחיפה','רילס','ig',IG('DJHjn88CIvw')],
  ['design','ig/DJHjlYgCc7f.jpg','קדימה לזכרם','תנועת אריאל · פלאייר','ig',IG('DJHjlYgCc7f')],
- ['design','ig/DJHjdgSChVp.jpg','אליהו מאיר אוחנה הי״ד','עיצוב לזכרו','ig',IG('DJHjdgSChVp')],
  ['video','ig/DJHitx6izep.jpg','כנפי אלישע','כתיבה, הפקה, צילום ועריכה · רילס','ig',IG('DJHitx6izep')],
 ];
 const LABEL = Object.fromEntries(CATS);
@@ -668,22 +675,24 @@ $('filters').innerHTML = CATS.map(([k,n],i)=>`<button role="tab" class="${i?'':'
 let cur = W;
 /* מדפים: כל עבודה נכנסת למדף הראשון שמתאים לה */
 const TOP=['Fa5tQ9QFrU0','9bSUwpcbSB0','DU9PHa5jB2c','9w0F-oSae7c','2M7Z31q0ijo','OCikYiT5ZqE','9RNpRigLFag','rn9XrGL6trs','DJHvx7jiZUR'];
+const BTS=['DdItfsLiLBX','DS648VnAvbE','DYekGM9CO9Q','DNp0zoNC1LA','DLRm76bi0ID'];
+const has=ids=>x=>ids.some(i=>x[1].includes(i));
 const SHELF=[
- ['הסרטונים הנבחרים',x=>TOP.some(i=>x[1].includes(i))],
+ ['הסרטונים הנבחרים',has(TOP)],
  ['עיצוב, לוגו ומיתוג',x=>x[0]==='design'||x[0]==='brand'],
- ['טקסים וזיכרון',x=>/זיכרון|אזכרה|הי״ד|הצדעה/.test(x[2])],
- ['חגים ומועדים',x=>/פסח|פורים|חנוכה|סליחות|הושענוער|עצמאות|שבועות|ל״ג|תשרי|נרות|מצות/.test(x[2]+x[3])],
- ['תנועות נוער ומסעות',x=>/מסע|ריקודגלים|ירושלים|צעדת|עיבל|מופעי|קיץ|אריאל|האריות|סיכום שנה תשפ|ספורט/.test(x[2]+x[3])],
- ['משפחות, עסקים ומאחורי הקלעים',x=>/חתונה|מצווה|דהן|בומש|אסי|R\.E\.L|המצלמה|הקמה|בשבע|של הלב/.test(x[2]+x[3])],
- ['ישיבות, קהילות וכנסים',()=>true],
+ ['מאחורי הקלעים',has(BTS)],
+ ['חגים ומועדים',x=>!/זיכרון|אזכרה|הי״ד|הצדעה/.test(x[2])&&/פסח|פורים|חנוכה|סליחות|הושענוער|עצמאות|שבועות|ל״ג|תשרי|נרות|מצות/.test(x[2]+x[3])],
+ ['תנועות נוער ומסעות',x=>!/זיכרון|אזכרה|הי״ד|הצדעה/.test(x[2])&&/מסע|ריקודגלים|ירושלים|צעדת|עיבל|מופעי|קיץ|אריאל|האריות|סיכום שנה תשפ|ספורט/.test(x[2]+x[3])],
+ ['סושיאל',x=>/חתונה|מצווה|דהן|בומש|אסי|של הלב/.test(x[2]+x[3])],
+ ['מוסדות, ישיבות, קהילות וכנסים',()=>true],
 ];
-const ORDER=[0,3,4,1,6,2,5];
+const ORDER=[0,3,4,1,6,5,2];
 let shelves=[];
 function draw(f){
   const g=SHELF.map(([n])=>[n,[]]);
   W.forEach(x=>g[SHELF.findIndex(([,t])=>t(x))][1].push(x));
-  shelves=ORDER.map(i=>[g[i][0],g[i][1].filter(x=>f==='all'||x[0]===f),i===0]).filter(x=>x[1].length);
-  $('shelves').innerHTML=shelves.map(([n,l,big],k)=>`<div class="shelf${big?' big':''}" data-k="${k}"><div class="sh"><h3>${n}</h3><small>${l.length}</small><div class="ar"><button type="button" data-d="1" aria-label="אחורה">→</button><button type="button" data-d="-1" aria-label="קדימה">←</button></div></div><div class="rowx">${l.map(([c,th,t,s,kind],i)=>`<figure class="it" data-i="${i}"><div class="im"><img src="img/${th}" alt="${t}" loading="lazy">${kind?`<span class="kind">${PLAY}</span>`:''}</div><figcaption>${t}<small>${s}</small></figcaption></figure>`).join('')}</div></div>`).join('');
+  shelves=ORDER.map(i=>[g[i][0],g[i][1].filter(x=>f==='all'||x[0]===f)]).filter(x=>x[1].length);
+  $('shelves').innerHTML=shelves.map(([n,l],k)=>`<div class="shelf" data-k="${k}"><div class="sh"><h3>${n}</h3><small>${l.length}</small><div class="ar"><button type="button" data-d="1" aria-label="אחורה">→</button><button type="button" data-d="-1" aria-label="קדימה">←</button></div></div><div class="rowx">${l.map(([c,th,t,s,kind],i)=>`<figure class="it" data-i="${i}"><div class="im"><img src="img/${th}" alt="${t}" loading="lazy">${kind?`<span class="kind">${PLAY}</span>`:''}</div><figcaption>${t}<small>${s}</small></figcaption></figure>`).join('')}</div></div>`).join('');
 }
 /* חיצים רק במדף שיש בו מה לגלול */
 const fitArrows=()=>document.querySelectorAll('.shelf').forEach(x=>{const r=x.querySelector('.rowx');x.querySelector('.ar').hidden=r.scrollWidth<=r.clientWidth+4;});
