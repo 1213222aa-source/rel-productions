@@ -226,6 +226,7 @@ dialog .media img,dialog .media video{max-width:92vw;max-height:80vh;width:auto;
 dialog .fr{position:relative;margin-inline:auto;background:#000;border-radius:8px;overflow:hidden}
 dialog .fr iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 dialog .fr.yt{width:min(92vw,calc(78vh * 16 / 9));aspect-ratio:16/9}
+dialog .fr.yt.tall{width:min(92vw,calc(78vh * 9 / 16));aspect-ratio:9/16}
 dialog .fr.ig{width:min(92vw,400px);height:min(74vh,720px);background:#fff}
 dialog .x{z-index:5}
 @media (max-width:640px){dialog .media{margin-top:64px}}
@@ -361,7 +362,7 @@ footer .copy a:hover{color:var(--w)}
 <section id="about" class="about">
   <div class="wrap">
     <div class="seal reveal" aria-hidden="true">
-      <svg class="ring" viewBox="0 0 400 400"><defs><path id="cir" d="M200,200 m-182,0 a182,182 0 1,1 364,0 a182,182 0 1,1 -364,0"/></defs><text direction="rtl" text-anchor="middle"><textPath href="#cir" startOffset="50%" textLength="1110" lengthAdjust="spacing">צילום וידאו • עריכה • צילום סטילס • עיצוב גרפי • הגברה • הפקת אירועים • סושיאל • הרצאות וסדנאות •</textPath></text></svg>
+      <svg class="ring" viewBox="0 0 400 400"><defs><path id="cir" d="M200,200 m-182,0 a182,182 0 1,1 364,0 a182,182 0 1,1 -364,0"/></defs><text direction="rtl" text-anchor="middle"><textPath href="#cir" startOffset="50%" textLength="1110" lengthAdjust="spacing">צילום וידאו • עריכה • צילום סטילס • עיצוב גרפי • הגברה • הפקת אירועים • סושיאל • סדנאות •</textPath></text></svg>
       <img src="img/badge.png" alt="">
     </div>
     <div class="about-txt reveal">
@@ -444,7 +445,7 @@ footer .copy a:hover{color:var(--w)}
           <option>בר/בת מצווה ואירוע משפחתי</option>
           <option>סרטון תדמית או מיתוג לעסק</option>
           <option>עיצוב גרפי בלבד</option>
-          <option>הרצאה או סדנה</option>
+          <option>סדנה</option>
           <option>סיכום אירוע או תוכן לאינסטגרם</option>
           <option>משהו אחר</option>
         </select>
@@ -478,7 +479,7 @@ const $ = id => document.getElementById(id);
 const PLAY = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M7 4v16l13-8z"/></svg>';
 
 /* ticker */
-const words = ['צילום וידאו','עריכה','צילום סטילס','עיצוב גרפי','הגברה','הפקת אירועים','סושיאל','הרצאות וסדנאות'];
+const words = ['צילום וידאו','עריכה','צילום סטילס','עיצוב גרפי','הגברה','הפקת אירועים','סושיאל','סדנאות'];
 const row = words.map(w=>`<span>${w}</span>`).join('');
 $('tick').innerHTML = row.repeat(6);
 
@@ -518,7 +519,7 @@ const svc = [
  ['mic','s-sound',2.119,'הגברה','ph/e6.jpg','סאונד נקי שכולם שומעים, מהשורה הראשונה ועד האחרונה.<br>לבר מצוות, בריתות ואירועי חברה.',['מערכת סאונד לאירוע','מיקרופונים לנאומים','מוזיקה ברקע','ליווי טכני כל הערב']],
  ['star','s-events',4.770,'הפקת אירועים','ph/e2.jpg','מהרעיון הראשון ועד שמכבים את האורות. אני מחזיק את כל החוטים כדי שאתם תוכלו פשוט ליהנות.',['תכנון מהרעיון ועד הביצוע','תיאום הצד הטכני','תוכן להקרנה','ליווי צמוד ביום עצמו','השכרת מכונות','השכרת מתנפחים']],
  ['phone','s-social',2.563,'סושיאל','brand/bumash-post.jpg','סיכומי אירועים, דברי תורה, רעיונות ותוכן לאינסטגרם. אני מצלם ועורך, ואתם מקבלים סרטון מוכן להעלאה.',['סיכומי אירועים','צילום דברי תורה','רעיונות לתוכן','רילס וסטוריז']],
- ['teach','s-lectures',5.512,'הרצאות וסדנאות','workshop-story.jpg','״לא רק סטורי״: סדנה והרצאה שאני מעביר על צילום ועריכת וידאו בסמארטפון. לומדים לצלם נכון, לערוך, ויוצאים עם סרטון מוכן לשיתוף.',['צילום בסמארטפון','תסריט, אור וסאונד','עריכה וכתוביות','ליווי גם אחרי הסדנה']],
+ ['teach','s-lectures',2.524,'סדנאות','workshop-story.jpg','״לא רק סטורי״: סדנה שאני מעביר על צילום ועריכת וידאו בסמארטפון. לומדים לצלם נכון, לערוך, ויוצאים עם סרטון מוכן לשיתוף.',['צילום בסמארטפון','תסריט, אור וסאונד','עריכה וכתוביות','ליווי גם אחרי הסדנה']],
 ];
 $('svl').innerHTML = svc.map(([ic,img,w,t,pk,d,l],k)=>`<article class="sv reveal"><div class="no">0${k+1}<b>${I[ic]}</b></div><h3><img class="t nm" src="img/type/${img}.png" alt="${t}" style="--w:${w}" loading="lazy"></h3><div class="desc"><p>${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="pic"><img src="img/${pk}" alt="" loading="lazy"></div></article>`).join('');
 /* portfolio: one place for everything */
@@ -626,7 +627,7 @@ const W = [
  ['design','ig/DQEgICXAiQV.jpg','חידון קליקרים','פלאייר','ig',IG('DQEgICXAiQV')],
  ['design','ig/DQEgHgqgpWK.jpg','תשועתם היית לנצח','פלאייר','ig',IG('DQEgHgqgpWK')],
  ['video','ig/DQDwK2iAlNG.jpg','סיכום חגי תשרי','המועצה הדתית רמת גן · רילס','ig',IG('DQDwK2iAlNG')],
- ['video','ig/DPvt1hTDCRG.jpg','הושענוער #1','רילס','ig',IG('DPvt1hTDCRG')],
+ ['video','ig/DPvt1hTDCRG.jpg','הושענוער #1','סרטון קצר','yt','https://www.youtube.com/shorts/vQupvggDYvY'],
  ['video','ig/DONuKKngrs_.jpg','מופע סליחות','כולנו כאחד · רילס','ig',IG('DONuKKngrs_')],
  ['design','ig/DONuFNUgrWB.jpg','געגוע, מופע עם נתנאל נגר','כולנו כאחד · פלאייר','ig',IG('DONuFNUgrWB')],
  ['video','ig/DOGkSz8Ao-5.jpg','ביקור הרב הראשי הרב קלמן בר','ישיבת יבנה · רילס','ig',IG('DOGkSz8Ao-5')],
@@ -645,7 +646,7 @@ const W = [
  ['design','ig/DJ2iHjsis3y.jpg','עולם חסד יבנה','עיצוב חולצה','ig',IG('DJ2iHjsis3y')],
  ['design','ig/DJ2iGrQiC0N.jpg','שבועות · כולנו כאחד','פלאייר','ig',IG('DJ2iGrQiC0N')],
  ['video','ig/DJTIALPoEYC.jpg','השפה של הלב','תפילה באהבה · רילס','ig',IG('DJTIALPoEYC')],
- ['video','ig/DJHvx7jiZUR.jpg','קליפ חודש ארגון תשפ״ה','תנועת אריאל חיפה · רילס','ig',IG('DJHvx7jiZUR')],
+ ['video','ig/DJHvx7jiZUR.jpg','קליפ חודש ארגון תשפ״ה','תנועת אריאל חיפה','yt',YT('odw5EunsfVE')],
  ['video','ig/DJHvm0ki-nW.jpg','צילום לילה','רילס','ig',IG('DJHvm0ki-nW')],
  ['video','ig/DJHvEFsCf9I.jpg','הרב יהודה בן עטר','תפילת יום העצמאות · רילס','ig',IG('DJHvEFsCf9I')],
  ['design','ig/DJHjv3GCViM.jpg','יום גיבוש ישיבת יבנה','פלאייר','ig',IG('DJHjv3GCViM')],
@@ -669,7 +670,10 @@ $('filters').addEventListener('click',e=>{const b=e.target.closest('button');if(
   document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b)); draw(b.dataset.f);});
 $('moreWork').addEventListener('click',()=>{shown+=24;draw(document.querySelector('#filters .on').dataset.f,true);});
 const lb=$('lb'), media=lb.querySelector('.media'), meta=lb.querySelector('.meta'); let li=0;
-const ytFrame=(src,t)=>`<div class="fr yt"><iframe src="https://www.youtube-nocookie.com/embed/${src.split('v=')[1].split('&')[0]}?autoplay=1&rel=0&playsinline=1" title="${t}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`;
+const UPLOADS='UURso7lIb37lbeZczqvc6SjQ'; // כל הסרטונים בערוץ, החדש ראשון
+const ytFrame=(src,t)=>{const id=(src.match(/(?:v=|shorts\/)([\w-]{11})/)||[])[1];
+  const u=id?`${id}?autoplay=1&`:`videoseries?list=${UPLOADS}&`;
+  return `<div class="fr yt${src.includes('/shorts/')?' tall':''}"><iframe src="https://www.youtube-nocookie.com/embed/${u}rel=0&playsinline=1" title="${t}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe></div>`;};
 function show(i){li=(i+cur.length)%cur.length;const [c,th,t,s,kind,src]=cur[li];
   if(kind==='mp4') media.innerHTML=`<video src="${src}" poster="img/${th}" controls autoplay playsinline controlslist="nodownload"></video>`;
   else if(kind==='yt')media.innerHTML=ytFrame(src,t);
@@ -678,9 +682,10 @@ function show(i){li=(i+cur.length)%cur.length;const [c,th,t,s,kind,src]=cur[li];
   meta.innerHTML=`<p>${t}<small>${s}</small></p>`;}
 $('tiles').addEventListener('click',e=>{const f=e.target.closest('figure');if(!f)return;show(+f.dataset.i);lb.showModal();});
 lb.addEventListener('close',()=>{media.innerHTML='';lb.classList.remove('solo');});
-/* הכתבה בבשבע נפתחת בנגן שבתוך האתר, בלי חיצים */
-document.querySelector('.press').addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();
-  media.innerHTML=ytFrame(e.currentTarget.href,'בחינוך יוצא מהכלל');meta.innerHTML='<p>״בחינוך יוצא מהכלל״<small>הכתבה בבשבע</small></p>';lb.classList.add('solo');lb.showModal();});
+/* כל קישור ליוטיוב נפתח בנגן שבתוך האתר, בלי חיצים */
+document.querySelectorAll('a[href*="youtube.com"]').forEach(a=>a.addEventListener('click',e=>{if(e.ctrlKey||e.metaKey||e.shiftKey)return;e.preventDefault();
+  const [t,s]=a.matches('.press')?['״בחינוך יוצא מהכלל״','הכתבה בבשבע']:['הסרטונים שלי','הערוץ ביוטיוב'];
+  media.innerHTML=ytFrame(a.href,t);meta.innerHTML=`<p>${t}<small>${s}</small></p>`;lb.classList.add('solo');lb.showModal();}));
 lb.querySelector('.x').onclick=()=>lb.close();
 lb.querySelector('.prev').onclick=()=>show(li-1);
 lb.querySelector('.next').onclick=()=>show(li+1);
@@ -688,7 +693,7 @@ lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
 addEventListener('keydown',e=>{if(!lb.open||lb.classList.contains('solo'))return;if(e.key==='ArrowLeft')show(li+1);if(e.key==='ArrowRight')show(li-1);});
 
 /* form */
-const need=['צילום וידאו','סטילס','עריכה','עיצוב','סושיאל','הגברה','הרצאה או סדנה','הפקה מלאה'];
+const need=['צילום וידאו','סטילס','עריכה','עיצוב','סושיאל','הגברה','סדנה','הפקה מלאה'];
 $('chips').innerHTML = need.map((n,i)=>`<label><input type="checkbox" id="fn${i}" name="fn${i}" value="${n}"><span>${n}</span></label>`).join('');
 $('f').addEventListener('submit',e=>{e.preventDefault();
   const picks=need.filter((_,i)=>$('fn'+i).checked);
