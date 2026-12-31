@@ -205,19 +205,6 @@ dialog.solo .prev,dialog.solo .next{display:none}
 .filters button:hover{border-color:#ffffff55;color:var(--w)}
 .filters button.on{background:var(--y);color:var(--k);border-color:var(--y)}
 .filters button.on small{color:#00000099}
-.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(178px,1fr));gap:10px}
-.tile{position:relative;aspect-ratio:4/5;border-radius:6px;overflow:hidden;background:#1d1d1d;cursor:zoom-in;animation:rise .5s var(--ease) both}
-.tile img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease),filter .4s}
-.tile.top img{object-position:50% 0}
-.tile:hover img{transform:scale(1.06);filter:brightness(.55)}
-.tile .cap{position:absolute;inset:auto 0 0;padding:12px 12px 11px;font-weight:700;font-size:14px;line-height:1.3;opacity:0;transform:translateY(6px);transition:all .3s}
-.tile .cap small{display:block;color:var(--y);font-size:12px;font-weight:700;margin-top:2px}
-.tile:hover .cap{opacity:1;transform:none}
-.tile .kind{position:absolute;top:9px;right:9px;width:30px;height:30px;border-radius:50%;background:#000a;backdrop-filter:blur(4px);display:grid;place-items:center;color:var(--y)}
-.tile .kind svg{width:13px;height:13px;margin-right:-2px}
-@keyframes rise{from{opacity:0;transform:translateY(16px)}}
-@media (hover:none){.tile .cap{opacity:1;transform:none;background:linear-gradient(transparent,#000d);padding-top:30px}}
-@media (max-width:640px){.tiles{grid-template-columns:repeat(3,1fr);gap:6px}.tile{border-radius:4px}.tile .cap{display:none}.tile .kind{width:24px;height:24px;top:6px;right:6px}.tile .kind svg{width:10px;height:10px}}
 .work .foot{display:flex;justify-content:center;gap:12px;margin-top:46px;flex-wrap:wrap}
 
 dialog{border:0;padding:0;background:transparent;max-width:94vw;max-height:94vh;margin:auto;color:var(--w)}
@@ -240,27 +227,6 @@ dialog .prev{right:18px}
 dialog .next{left:18px}
 dialog .cta{padding:10px 18px;font-size:15px}
 
-/* services: film strip */
-.film{display:grid;gap:14px}
-.strip{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;padding:30px 12px;background:#050505;border-radius:8px;position:relative}
-.strip::before,.strip::after{content:"";position:absolute;inset-inline:12px;height:12px;background:repeating-linear-gradient(90deg,var(--y) 0 18px,transparent 18px 38px);opacity:.75;-webkit-mask:radial-gradient(#000,#000);border-radius:2px}
-.strip::before{top:9px}.strip::after{bottom:9px}
-.fr8{position:relative;aspect-ratio:5/6;overflow:hidden;border-radius:4px;background:#1d1d1d;text-align:right;display:block;width:100%}
-.fr8>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:grayscale(.55) brightness(.78);transition:filter .5s,transform .8s var(--ease)}
-.fr8>img.fit{object-fit:contain;object-position:50% 34%;background:#0b0b0b}
-.fr8::after{content:"";position:absolute;inset:0;background:linear-gradient(#000000a8,transparent 26%,transparent 45%,#000000eb 90%);transition:background .4s}
-.fr8 .n{position:absolute;z-index:2;top:14px;right:14px;left:14px;display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:14px;letter-spacing:.1em}
-.fr8 .n i{width:38px;height:38px;border-radius:50%;background:#0b0b0bb8;color:var(--y);display:grid;place-items:center}.fr8 .n svg{width:19px;height:19px}
-.fr8 .b{position:absolute;z-index:2;inset:auto 18px 18px}
-.fr8 .t{--fs:min(3.1vw,44px)}
-.fr8 .d{display:grid;grid-template-rows:0fr;transition:grid-template-rows .45s var(--ease)}
-.fr8 .d>div{overflow:hidden}
-.fr8 .d p{font-size:15px;line-height:1.5;color:var(--w);padding-top:calc(12px + .5em)}
-.fr8 .d em{display:block;font-style:normal;font-size:13px;line-height:1.5;color:var(--y);font-weight:700;margin-top:8px}
-.fr8.on>img{filter:none;transform:scale(1.05)}.fr8.on::after{background:linear-gradient(#0006,#000000f2 62%)}.fr8.on .d{grid-template-rows:1fr}
-@media (hover:hover){.fr8:hover>img{filter:none;transform:scale(1.05)}.fr8:hover::after{background:linear-gradient(#0006,#000000f2 62%)}.fr8:hover .d{grid-template-rows:1fr}}
-@media (max-width:900px){.film{gap:0;background:#050505;border-radius:8px}.strip{grid-template-columns:repeat(6,1fr);gap:8px;padding:26px 8px}.fr8{grid-column:span 3}.strip:has(.on) .fr8{grid-column:span 2}.strip::before,.strip::after{height:9px}.fr8{aspect-ratio:4/5}.fr8 .t{--fs:min(7vw,44px)}.fr8 .b{inset:auto 12px 12px}.fr8 .n{top:10px;right:10px;left:10px}.fr8 .n i{width:32px;height:32px}.strip .fr8.on{grid-column:1/-1;order:-1;aspect-ratio:5/4}.strip:has(.on) .fr8:not(.on) .n i{display:none}}
-
 /* portfolio: shelves */
 .shelf{margin-top:38px}
 .shelf .sh{display:flex;align-items:center;gap:12px;margin-bottom:14px}
@@ -270,7 +236,7 @@ dialog .cta{padding:10px 18px;font-size:15px}
 .shelf .ar:not([hidden]){margin-inline-start:auto;display:flex;gap:8px}
 .shelf .ar button{width:40px;height:40px;border-radius:50%;border:1px solid #ffffff30;font-size:20px;line-height:1;transition:all .2s}
 .shelf .ar button:hover{background:var(--y);color:var(--k);border-color:var(--y)}
-.shelf .rowx{--h:190px;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;margin-inline:-4vw;padding-inline:4vw;scroll-padding-inline:4vw}
+.shelf .rowx{--h:190px;display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x proximity;scrollbar-width:none;--g:max(4vw,50vw - 640px);margin-inline:calc(var(--g) * -1);padding-inline:var(--g);scroll-padding-inline:var(--g)}
 .shelf .rowx::-webkit-scrollbar{display:none}
 .shelf.big .rowx{--h:270px}
 .it{flex:none;scroll-snap-align:start;cursor:pointer;width:min-content}
@@ -439,7 +405,7 @@ footer .copy a:hover{color:var(--w)}
         <h2 class="row"><img class="t big" src="img/type/h-eight.png" alt="שמונה שירותים." style="--w:5.392;margin-bottom:calc(var(--fs) * .096)"><img class="t big" src="img/type/h-one.png" alt="הפקה אחת." style="--w:3.925;margin-bottom:calc(var(--fs) * -.1)"></h2>
       </div>
     </div>
-    <div class="film" id="film"></div>
+    <div class="svl" id="svl"></div>
   </div>
 </section>
 
@@ -560,13 +526,10 @@ const svc = [
  ['gfx','s-design',3.464,'עיצוב גרפי','work/f-gala.jpg','פלאיירים, רולאפים, שלטים, לוגואים וכל מה שצריך לעצב לאירוע, למוסד או לעסק.',['פוסטרים ופלאיירים','רולאפים ושלטים','לוגו ומיתוג לעסק','מצגות לטקסים','הזמנות','מגנטים','חולצות']],
  ['mic','s-sound',2.119,'הגברה','ph/e6.jpg','סאונד נקי שכולם שומעים, מהשורה הראשונה ועד האחרונה.<br>לבר מצוות, בריתות ואירועי חברה.',['מערכת סאונד לאירוע','מיקרופונים לנאומים','מוזיקה ברקע','ליווי טכני כל הערב']],
  ['star','s-events',4.770,'הפקת אירועים','ph/e2.jpg','מהרעיון הראשון ועד שמכבים את האורות. אני מחזיק את כל החוטים כדי שאתם תוכלו פשוט ליהנות.',['תכנון מהרעיון ועד הביצוע','תיאום הצד הטכני','תוכן להקרנה','ליווי צמוד ביום עצמו','השכרת מכונות','השכרת מתנפחים']],
- ['phone','s-social',2.563,'סושיאל','ig/DXbUuBnAgRq.jpg','סיכומי אירועים, דברי תורה, רעיונות ותוכן לאינסטגרם. אני מצלם ועורך, ואתם מקבלים סרטון מוכן להעלאה.',['סיכומי אירועים','צילום דברי תורה','רעיונות לתוכן','רילס וסטוריז']],
+ ['phone','s-social',2.563,'סושיאל','brand/bumash-post.jpg','סיכומי אירועים, דברי תורה, רעיונות ותוכן לאינסטגרם. אני מצלם ועורך, ואתם מקבלים סרטון מוכן להעלאה.',['סיכומי אירועים','צילום דברי תורה','רעיונות לתוכן','רילס וסטוריז']],
  ['teach','s-lectures',2.524,'סדנאות','workshop-story.jpg','״לא רק סטורי״: סדנה שאני מעביר על צילום ועריכת וידאו בסמארטפון. לומדים לצלם נכון, לערוך, ויוצאים עם סרטון מוכן לשיתוף.',['צילום בסמארטפון','תסריט, אור וסאונד','עריכה וכתוביות','ליווי גם אחרי הסדנה']],
 ];
-const BASE={'s-video':0.024,'s-edit':0.103,'s-stills':0.032,'s-design':0.103,'s-sound':0.024,'s-events':0.202,'s-social':0.032,'s-lectures':0.004}; // מרחק קו הכתב מתחתית התמונה, כדי שכל השמות יישבו באותו גובה
-const frame=([ic,img,w,t,pk,d,l],k)=>`<button class="fr8" type="button" aria-expanded="false"><img src="img/${pk}" alt="" loading="lazy"${pk.startsWith('workshop')?' class="fit"':''}><span class="n">0${k+1}<i>${I[ic]}</i></span><span class="b"><img class="t" src="img/type/${img}.png" alt="${t}" style="--w:${w};margin-bottom:calc(var(--fs) * -${BASE[img]})"><span class="d"><div><p>${d}</p><em>${l.join(' · ')}</em></div></span></span></button>`;
-$('film').innerHTML=[0,4].map(o=>`<div class="strip">${svc.slice(o,o+4).map((x,i)=>frame(x,o+i)).join('')}</div>`).join('');
-$('film').addEventListener('click',e=>{const f=e.target.closest('.fr8');if(!f)return;const on=!f.classList.contains('on');document.querySelectorAll('.fr8.on').forEach(x=>{x.classList.remove('on');x.setAttribute('aria-expanded','false');});f.classList.toggle('on',on);f.setAttribute('aria-expanded',on);});
+$('svl').innerHTML = svc.map(([ic,img,w,t,pk,d,l],k)=>`<article class="sv reveal"><div class="no">0${k+1}<b>${I[ic]}</b></div><h3><img class="t nm" src="img/type/${img}.png" alt="${t}" style="--w:${w}" loading="lazy"></h3><div class="desc"><p>${d}</p><ul>${l.map(x=>`<li>${x}</li>`).join('')}</ul></div><div class="pic"><img src="img/${pk}" alt="" loading="lazy"></div></article>`).join('');
 /* portfolio: one place for everything */
 const CATS = [['all','הכול'],['video','וידאו'],['design','עיצוב גרפי'],['brand','לוגו ומיתוג'],['photo','צילום']];
 const YT = id => 'https://www.youtube.com/watch?v='+id;
