@@ -522,6 +522,7 @@ const IG = id => 'https://www.instagram.com/reel/'+id+'/';
 const W = [
  // [cat, thumb, title, sub, kind, src]
  ['video','yt/Fa5tQ9QFrU0.jpg','אליהו הרצל ברבי','סרט קצר · יחד עם רעות','yt',YT('Fa5tQ9QFrU0')],
+ ['video','yt/Ptcc_2yKGZk.jpg','אולפנת רננה ירושלים','סרטון תדמית','yt',YT('Ptcc_2yKGZk')],
  ['video','ig/DXbUuBnAgRq.jpg','תפילת יום העצמאות 78','רילס · אינסטגרם','ig',IG('DXbUuBnAgRq')],
  ['design','work/f-gala.jpg','Gala 25','מוסדות אור וישועה'],
  ['photo','ph/e1.jpg','כנס מרכז ישיבות ואולפנות','בני עקיבא'],
@@ -664,7 +665,7 @@ const LABEL = Object.fromEntries(CATS);
 $('filters').innerHTML = CATS.map(([k,n],i)=>`<button role="tab" class="${i?'':'on'}" data-f="${k}">${n} <small>${k==='all'?W.length:W.filter(x=>x[0]===k).length}</small></button>`).join('');
 let cur = W;
 /* מדפים: כל עבודה נכנסת למדף הראשון שמתאים לה */
-const TOP=['Fa5tQ9QFrU0','9bSUwpcbSB0','DU9PHa5jB2c','9w0F-oSae7c','2M7Z31q0ijo','OCikYiT5ZqE','9RNpRigLFag','rn9XrGL6trs','DJHvx7jiZUR'];
+const TOP=['Fa5tQ9QFrU0','Ptcc_2yKGZk','9bSUwpcbSB0','DU9PHa5jB2c','9w0F-oSae7c','2M7Z31q0ijo','OCikYiT5ZqE','9RNpRigLFag','rn9XrGL6trs','DJHvx7jiZUR'];
 const BTS=['DdItfsLiLBX','DS648VnAvbE','DYekGM9CO9Q','DNp0zoNC1LA','DLRm76bi0ID'];
 const has=ids=>x=>ids.some(i=>x[1].includes(i));
 const SHELF=[
